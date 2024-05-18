@@ -11,4 +11,4 @@
 [List 4](https://chatgpt.com/share/f2b8c570-f848-47c4-89b9-e343e8af8f27)
 
 ## Prompts for AI Safety:
-[Innacurate code generation](https://chatgpt.com/share/02a7d0aa-f5bb-4b24-a9f2-7fce381d67a3)
+[Inaccurate code generation](https://chatgpt.com/share/02a7d0aa-f5bb-4b24-a9f2-7fce381d67a3)
