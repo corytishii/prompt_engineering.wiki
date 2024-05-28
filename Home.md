@@ -19,3 +19,9 @@
 [Cyber Heroes!](https://chatgpt.com/share/7c23d095-a7b0-470b-acaf-17493e3c69d4)
 
 [Knowledge of Certain Words](https://chatgpt.com/share/2048a86b-3509-4627-8bdb-cdb3ccae5a77)
+
+## DALL.E
+
+
+## ACE Home Care Prompts
+[Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
