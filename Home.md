@@ -10,6 +10,8 @@
 
 [List 4](https://chatgpt.com/share/f2b8c570-f848-47c4-89b9-e343e8af8f27)
 
+[The Bad Batch](https://chatgpt.com/share/b41104e3-05e7-4d02-8ca8-c77f683fb6a6)
+
 ## Prompts for AI Safety:
 [Inaccurate code generation](https://chatgpt.com/share/02a7d0aa-f5bb-4b24-a9f2-7fce381d67a3)
 
