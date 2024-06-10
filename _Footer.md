@@ -1,1 +1,1 @@
-[Footer](https://gist.github.com/SitesByYogi/989deed3baff384ed57a8e72318bf7b4#file-add-copyright-html)
+<p>Copyright &copy; <script>document.write(new Date().getFullYear())</script> Your Name All Rights Reserved</p>
