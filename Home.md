@@ -23,6 +23,13 @@
 [Knowledge of Certain Words](https://chatgpt.com/share/2048a86b-3509-4627-8bdb-cdb3ccae5a77)
 
 ## DALL·E 3
+<img width="691" alt="Screenshot 2024-06-10 at 6 59 45 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/72712b2b-5628-4524-8c25-be2016b6a842">
+
+<img width="692" alt="Screenshot 2024-06-10 at 7 00 02 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/2266a511-de91-48c5-8634-45bad56d0f1c">
+
+
+## Enchanted Garden with Japanese Flair
+
 
 
 ## ACE Home Care Prompts
