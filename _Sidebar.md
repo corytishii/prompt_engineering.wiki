@@ -5,6 +5,9 @@
 
 <img width="691" alt="Screenshot 2024-06-10 at 6 59 45 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/b7764e0a-77ac-4d51-8d63-2d9817f02086">
 
+<img width="692" alt="Screenshot 2024-06-10 at 7 00 02 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/780afbf5-a29a-45d0-8568-246f12e5e9e3">
+
+
 ## Futuristic city with an Art Deco flair
 
 <img width="692" alt="Screenshot 2024-06-10 at 7 02 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/db6e4725-d31b-4d13-b7c9-01f46280b997">
