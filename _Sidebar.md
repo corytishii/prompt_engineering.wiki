@@ -19,3 +19,10 @@
 
 
 ## Empty Pillow
+### Before
+<img width="410" alt="Screenshot 2024-06-14 at 7 03 47 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/592e5e58-b293-4a6b-8d44-5209dd8e07a7">
+
+
+### After
+<img width="418" alt="Screenshot 2024-06-14 at 7 04 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/c6ad5e78-7711-4e69-b9c3-16fd2ed2f547">
+
