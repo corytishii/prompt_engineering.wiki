@@ -30,6 +30,10 @@
 
 <img width="692" alt="Screenshot 2024-06-10 at 7 00 02 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/2266a511-de91-48c5-8634-45bad56d0f1c">
 
+###  Futuristic City
+
+<img width="692" alt="Screenshot 2024-06-10 at 7 02 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/eecf5e87-f9b8-453f-b581-e155c832a2cc">
+
 
 
 ## ACE Home Care Prompts
