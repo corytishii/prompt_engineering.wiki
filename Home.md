@@ -47,6 +47,8 @@
 ### Blue Empty Pillow-After
 <img width="418" alt="Screenshot 2024-06-14 at 7 04 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/7513d3d3-0905-4ac3-8446-a0aea1d28808">
 
+### 6-Bit Futuristic Robot
+<img width="993" alt="Screenshot 2024-06-18 at 4 30 45 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/a38195da-9d82-47c1-b15b-24b98d9e8809">
 
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
