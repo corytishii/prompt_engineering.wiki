@@ -41,10 +41,10 @@
 ###  Empty Tabletop Tray-After
 <img width="407" alt="Screenshot 2024-06-14 at 7 02 04 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/75e664bf-0a66-48dd-9e14-dcc469d9c514">
 
-### Blue Patterned Pillow-Before
+### Blue Empty Pillow-Before
 <img width="410" alt="Screenshot 2024-06-14 at 7 03 47 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/fa7453a7-7bfa-4131-bbfe-733c333336b9">
 
-### Blue Patterned Pillow-After
+### Blue Empty Pillow-After
 <img width="418" alt="Screenshot 2024-06-14 at 7 04 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/7513d3d3-0905-4ac3-8446-a0aea1d28808">
 
 
