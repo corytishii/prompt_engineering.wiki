@@ -34,11 +34,11 @@
 
 <img width="692" alt="Screenshot 2024-06-10 at 7 02 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/eecf5e87-f9b8-453f-b581-e155c832a2cc">
 
-###  Empty Tray-Before
+###  Empty Tabletop tray-Before
 
 <img width="404" alt="Screenshot 2024-06-14 at 7 03 16 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/cbf615cf-0aec-4f9c-9c5b-261bd74d178d">
 
-###  Empty Tray-After
+###  Empty Tabletop Tray-After
 <img width="407" alt="Screenshot 2024-06-14 at 7 02 04 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/75e664bf-0a66-48dd-9e14-dcc469d9c514">
 
 
