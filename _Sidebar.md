@@ -29,7 +29,7 @@
 ### After
 <img width="418" alt="Screenshot 2024-06-14 at 7 04 01 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/c6ad5e78-7711-4e69-b9c3-16fd2ed2f547">
 
-### 6-bit futuristic robot
+### 6-Bit Futuristic Robot
 <img width="993" alt="Screenshot 2024-06-18 at 4 30 45 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/a38195da-9d82-47c1-b15b-24b98d9e8809">
 
 
