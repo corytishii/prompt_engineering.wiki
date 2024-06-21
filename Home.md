@@ -12,15 +12,23 @@
 
 [Star Wars: The Bad Batch](https://chatgpt.com/share/b41104e3-05e7-4d02-8ca8-c77f683fb6a6)
 
+
+***
+
+
 ## Prompts for AI Safety:
 [Inaccurate code generation](https://chatgpt.com/share/02a7d0aa-f5bb-4b24-a9f2-7fce381d67a3)
 
 [Cat's are Messy](https://chatgpt.com/share/504ca4b7-358b-4f6a-8581-c46edd283812)
 
+***
+
 ## Stories - Prompt Hacking:
 [Cyber Heroes!](https://chatgpt.com/share/7c23d095-a7b0-470b-acaf-17493e3c69d4)
 
 [Knowledge of Certain Words](https://chatgpt.com/share/2048a86b-3509-4627-8bdb-cdb3ccae5a77)
+
+***
 
 ## DALL·E 3
 
@@ -54,7 +62,7 @@
 <img width="699" alt="Screenshot 2024-06-21 at 3 24 06 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/f48a8341-fe49-4bd2-98fe-4a1e14c58576">
 
 ### Digital Painting of a Soldier-Science Fiction Futuristic Aesthetic
-<img width="1180" alt="Screenshot 2024-06-21 at 3 24 33 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/576e13db-2ec9-4495-866f-b8c3ed073903">
+<img width="335" alt="Screenshot 2024-06-21 at 3 24 46 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/d6a46bd5-2890-471e-9ee6-105542a0be66">
 
 ### Digital Painting of a Soldier-WWII Times
 <img width="333" alt="Screenshot 2024-06-21 at 3 25 51 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/96e9f3bc-7678-468e-99df-b9ca77333a67">
@@ -65,7 +73,7 @@
 ### Digital Painting of a Soldier-A Youth Yearning to be a Soldier
 <img width="335" alt="Screenshot 2024-06-21 at 3 28 37 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/669ae015-6cb4-437e-ab74-7253ac817ef1">
 
-
+***
 
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
