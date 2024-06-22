@@ -1,4 +1,6 @@
 # Prompt Engineering
+## Welcome to my Portfolio. Here is are my projects showcasing LLM's, Machine Learning, and NLPs.
+
 ### Being able to communicate efficiently is vital to our work.
 
 ## Created Prompts:
