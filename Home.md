@@ -28,7 +28,7 @@
 
 ***
 
-# RAG
+# Agentic RAG
 
 ## LLM-Based Chatbot
 
