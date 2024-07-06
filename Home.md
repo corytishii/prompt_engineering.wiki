@@ -108,5 +108,8 @@
 
 ***
 
+## New Info in Prompts
+[New Information in Prompts](https://chatgpt.com/share/f3159e40-54ba-4ebf-8038-4813d77995da) 
+
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
