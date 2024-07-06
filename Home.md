@@ -98,6 +98,8 @@
 
 ***
 
+## Basil Plant Care Tips
+[Basil Plant Care Tips](https://chatgpt.com/share/eeb25b8f-1426-4ad6-84a6-cd166c5ebedb)
 
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
