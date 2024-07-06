@@ -98,7 +98,7 @@
 
 ***
 
-## Basil Plant Care Tips
+## Prompt Patterns--Basil Plant Care Tips
 [Basil Plant Care Tips](https://chatgpt.com/share/eeb25b8f-1426-4ad6-84a6-cd166c5ebedb)
 
 ## ACE Home Care Prompts
