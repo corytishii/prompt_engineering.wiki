@@ -6,12 +6,12 @@
 
 ***
 
-## Prompt Patterns--Basil Plant Care Tips
+## Prompt Patterns-Persona Pattern-Basil Plant Care Tips
 [Basil Plant Care Tips](https://chatgpt.com/share/eeb25b8f-1426-4ad6-84a6-cd166c5ebedb)
 
 ***
 
-## Creating Prompts with New Info
+## Creating Prompts with New Information
 [New Information in Prompts](https://chatgpt.com/share/f3159e40-54ba-4ebf-8038-4813d77995da) 
 
 ## Prompt Patterns -- Question Refinement Pattern
