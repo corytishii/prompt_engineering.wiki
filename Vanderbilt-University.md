@@ -8,5 +8,17 @@
 
 ***
 
-## New Info in Prompts
+## Creating Prompts with New Info
 [New Information in Prompts](https://chatgpt.com/share/f3159e40-54ba-4ebf-8038-4813d77995da) 
+
+## Applying Prompt Patterns -- Question Refinement Pattern
+[Q. Refinement Pattern](https://chatgpt.com/share/8825827c-4655-47bf-98e8-3b5658a674b9)
+
+## Applying Prompt Patterns -- Cognitive Verifier Pattern
+[CV Pattern](https://chatgpt.com/share/2644d385-cf69-4d5a-89bb-8aff8cad8bef)
+
+***
+
+## Few-Shot Prompting Examples
+[Plant Care Adventures](https://chatgpt.com/share/b9051229-6839-4e90-a56b-5fa7b855d8c5)
+
