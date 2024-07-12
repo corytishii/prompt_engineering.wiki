@@ -98,7 +98,7 @@
 
 ***
 
-## Vanderbilt University
+## VB University
 [Prompts](https://github.com/corytishii/prompt_engineering/wiki/Vanderbilt-University)
 
 ## ACE Home Care Prompts
