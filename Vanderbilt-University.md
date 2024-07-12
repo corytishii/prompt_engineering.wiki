@@ -1,4 +1,4 @@
-# Course 1--Prompt Engineering
+## Course 1--Prompt Engineering
 ***
 
 ## Planning a Trip to Japan
