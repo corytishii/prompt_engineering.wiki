@@ -97,7 +97,6 @@
 <img width="1440" alt="Screenshot 2024-06-21 at 5 00 48 PM" src="https://github.com/corytishii/prompt_engineering/assets/78766336/0123babd-3cb3-4000-9b68-a077d526a6f2">
 
 ***
-Vanderbilt University
 
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
