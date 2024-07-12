@@ -1,3 +1,6 @@
+# Course 1--Prompt Engineering
+***
+
 ## Planning a Trip to Japan
 [Japan Trip](https://chatgpt.com/share/e5bea84f-fce7-4b36-a5ee-278c88c1324d)
 
