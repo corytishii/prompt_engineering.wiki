@@ -22,3 +22,10 @@
 ## Few-Shot Prompting Examples
 [Plant Care Adventures](https://chatgpt.com/share/b9051229-6839-4e90-a56b-5fa7b855d8c5)
 
+***
+
+## Template Pattern
+[Star War's Captain Rex Trivia Questions](https://chatgpt.com/share/92777145-f5e0-40b7-9587-08e69297340d)
+
+## Recipe Pattern
+[Baked Goods](https://chatgpt.com/share/77dcad3f-4dd9-4e7c-9529-f043c36fce11)
