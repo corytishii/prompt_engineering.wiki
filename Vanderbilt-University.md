@@ -28,6 +28,8 @@
 ***
 
 ## Template Pattern
+[Additional Star War's Captain Rex Trivia Questions](https://chatgpt.com/share/c229710e-4e4b-4ee6-b794-760a1b1fec15)
+
 [Star War's Captain Rex Trivia Questions](https://chatgpt.com/share/92777145-f5e0-40b7-9587-08e69297340d)
 
 ## Recipe Pattern
