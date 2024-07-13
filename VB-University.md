@@ -31,6 +31,9 @@
 ## Game Play Pattern
 [Star Wars Holo Find Game](https://chatgpt.com/share/2ff2bf56-f892-4f4d-ba89-f92fc6adc65e)
 
+## Meta Language Pattern
+[Herb Recommendations](https://chatgpt.com/share/7db6440b-6db5-4fe2-89f2-4c13c24fcaea)
+
 ***
 
 ## Template Pattern
