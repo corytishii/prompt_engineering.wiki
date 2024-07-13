@@ -6,7 +6,7 @@
 ## Created Prompts:
 [List 1](https://chatgpt.com/share/e935b869-9c9c-42e5-b621-247e423e30ed)
 
-[List 2](https://chatgpt.com/share/cba4082b-594e-4d8c-b908-ad702150f0a5)
+Cat Robot Naming Ideas & Pet Company Info Inspiration [List 2](https://chatgpt.com/share/cba4082b-594e-4d8c-b908-ad702150f0a5)
 
 Tree's & Crosshair [List 3](https://chatgpt.com/share/b41104e3-05e7-4d02-8ca8-c77f683fb6a6)
 
