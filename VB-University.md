@@ -25,6 +25,12 @@
 ## Few-Shot Prompting Examples
 [Plant Care Adventures](https://chatgpt.com/share/b9051229-6839-4e90-a56b-5fa7b855d8c5)
 
+## Chain-of-Thought Pattern
+[Water with Ice Melting](https://chatgpt.com/share/33446e36-ec16-4a06-97f6-d08932495fb3)
+
+## Game Play Pattern
+[Star Wars Holo Find Game](https://chatgpt.com/share/2ff2bf56-f892-4f4d-ba89-f92fc6adc65e)
+
 ***
 
 ## Template Pattern
