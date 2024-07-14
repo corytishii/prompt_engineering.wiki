@@ -65,3 +65,9 @@
 ***
 ## Alternative Approaches
 [Pattern](https://chatgpt.com/share/f32b9ebb-32ef-48b0-8ad5-780b7f7a40b0)
+
+
+***
+## Ask For Input Pattern
+[Harvesting Basil](https://chatgpt.com/share/67993fe2-58bd-41ec-ba55-7d8dd61b3e43)
+
