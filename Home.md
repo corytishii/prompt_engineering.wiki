@@ -14,6 +14,8 @@ Blue Ringed Octopus & Damsel in Distresses [List 4](https://chatgpt.com/share/f2
 
 Tree's & Crosshair [Star Wars: The Bad Batch](https://chatgpt.com/share/b41104e3-05e7-4d02-8ca8-c77f683fb6a6)
 
+The Bad Batch [Star Wars: The Bad Batch](https://chatgpt.com/share/badf1f56-e12b-4dbd-94ec-6d3a72620ab8)
+
 ***
 
 ## Prompts for AI Safety:
