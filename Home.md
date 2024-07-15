@@ -101,8 +101,7 @@ The Bad Batch [Star Wars: The Bad Batch](https://chatgpt.com/share/badf1f56-e12b
 ***
 
 ## VB University
-[Prompts P.1](https://github.com/corytishii/prompt_engineering/wiki/VB-University)
-[Prompts P.2](https://github.com/corytishii/prompt_engineering/wiki/VB-University (Ongoing De-Bugging)
+
 
 ## ACE Home Care Prompts
 [Curious Prompts](https://chatgpt.com/share/c8c55519-3808-41c3-939e-6c0e5fc5aaf5)
