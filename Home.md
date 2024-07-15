@@ -101,6 +101,7 @@ The Bad Batch [Star Wars: The Bad Batch](https://chatgpt.com/share/badf1f56-e12b
 ***
 
 ## VB University
+[Part 1](https://github.com/corytishii/prompt_engineering/wiki/VBUniversity)
 [Part 2](https://github.com/corytishii/prompt_engineering/wiki/VB-University-(Ongoing-De%E2%80%90Bugging))
 
 
