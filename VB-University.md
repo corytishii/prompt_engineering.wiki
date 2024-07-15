@@ -41,10 +41,17 @@
 
 [Star War's Captain Rex Trivia Questions](https://chatgpt.com/share/92777145-f5e0-40b7-9587-08e69297340d)
 
+***
+
 ## Recipe Pattern
 [Baked Goods](https://chatgpt.com/share/77dcad3f-4dd9-4e7c-9529-f043c36fce11)
+
+***
 
 ## Alternative Approach
 [Original & Alternate](https://chatgpt.com/share/f32b9ebb-32ef-48b0-8ad5-780b7f7a40b0)
 
-sdsdsd
+*** Ask For Inputs
+[Phrases](https://chatgpt.com/share/67993fe2-58bd-41ec-ba55-7d8dd61b3e43)
+
+## 
