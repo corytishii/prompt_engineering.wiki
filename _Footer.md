@@ -1,1 +1,1 @@
-<p>Copyright &copy; <script>document.write(new Date().getFullYear())</script> Cory Ishii All Rights Reserved</p>
+<p>Copyright &copy; <script>document.write(2024().getFullYear())</script> Cory Ishii All Rights Reserved</p>
