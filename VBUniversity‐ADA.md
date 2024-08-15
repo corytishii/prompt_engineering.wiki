@@ -89,6 +89,8 @@ Download Posts.zip`
 ![the-bad-batch3x08_0063](https://github.com/user-attachments/assets/cb6a76e0-37e7-4271-8a4a-f5a5c7570912)
 ![tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048](https://github.com/user-attachments/assets/b6910b92-69a5-4358-a172-bd5e0212ab5b)
 
+`Input: Using these images I've attached from https://www.cap-that.com/starwars/the-bad-batch/308/, create copies of each image in multiple different sizes.`
+
 
 
 ***
