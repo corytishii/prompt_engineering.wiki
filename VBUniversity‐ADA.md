@@ -12,61 +12,67 @@
 	However, that’s where I come in. I’ve spent a lot of time & energy reading recipe books among many other hobbies (the books were my reading material at night or in the bathroom, haha). I’ve also watched cooking channels for most of my life, & was a constant presence in the kitchen when my Mom was. When I told my Mom that I was writing a recipe archive of all of the recipes we’ve made over the years, she was thrilled. This also motivated her to keep track of the ratio of ingredients she was using for the various dishes.
 	This cookbook archive is a combination of all the recipes from my childhood, early experiments for recipes that turned out to be very good, & some new ones we’ve learned along the way. I hope you enjoy a taste of several Asian cultures that have married to create the purest expression of comfort."
 
-ChatGPT Output: This statement reflects the rich culinary tradition and personal history within an Asian-American household, emphasizing the role of family influences and personal dedication in developing cooking skills. Here's a detailed analysis:
-Cultural Context and Family Influence
+Output: This statement reflects the rich culinary tradition and personal history within an Asian-American household, emphasizing the role of family influences and personal dedication in developing cooking skills. Here's a detailed analysis:
 
-    Cultural Background:
+**Cultural Context and Family Influence**
+
+   **1. Cultural Background:**
         The author mentions growing up in a "typical Asian-American household," highlighting the cultural context in which their cooking skills were nurtured.
         The statement suggests that in many Asian-American families, cooking is an integral part of daily life and cultural expression.
 
-    Family Role Models:
+   **2. Family Role Models:**
         The author credits their mother and paternal grandmother as inspirations for their cooking, underscoring the importance of matriarchal figures in transmitting culinary traditions.
         The maternal grandmother's lack of enjoyment in cooking is noted, which paradoxically motivated the author's mother to excel in the kitchen out of necessity and a desire to create a different experience for her family.
 
-    Learning and Tradition:
+   **3. Learning and Tradition:**
         The author's mother’s approach to cooking, described as "measuring from the heart," indicates a reliance on intuition and experience rather than strict measurements, a common trait in traditional cooking.
         The lack of written recipes signifies the oral and experiential nature of culinary knowledge passed down through generations.
 
-Personal Journey and Dedication
+**Personal Journey and Dedication**
 
-    Personal Effort:
+    **1. Personal Effort:**
         The author describes their extensive efforts in reading recipe books and watching cooking channels, demonstrating a proactive approach to learning and improving their culinary skills.
         This dedication is further illustrated by their constant presence in the kitchen, observing and assisting their mother.
 
-    Recipe Documentation:
+    **2. Recipe Documentation:**
         The decision to write a recipe archive indicates a desire to preserve family recipes and culinary heritage for future generations.
         The author's initiative motivated their mother to start keeping track of ingredient ratios, bridging the gap between traditional cooking methods and modern recipe documentation.
 
-Culinary Archive and Legacy
+**Culinary Archive and Legacy**
 
-    Content of the Cookbook:
+   **1. Content of the Cookbook:**
         The cookbook archive includes a mix of childhood recipes, successful experiments, and newly acquired recipes, showcasing a blend of tradition and innovation.
         This compilation reflects the evolving nature of culinary practices within the family, incorporating diverse influences and personal creativity.
 
-    Expression of Comfort:
+   **2. Expression of Comfort:**
         The cookbook aims to offer "a taste of several Asian cultures that have married to create the purest expression of comfort," suggesting a fusion of culinary traditions that embody the family's unique heritage and experiences.
         The emphasis on comfort food highlights the emotional and nostalgic value of these recipes, aiming to evoke the warmth and love associated with home-cooked meals.
 
-Conclusion
+**Conclusion**
 
 The statement illustrates a deep connection to family, culture, and the culinary arts, portraying cooking as both a practical necessity and a heartfelt tradition. It underscores the importance of preserving and sharing these traditions through written recipes, ensuring they continue to bring comfort and joy to future generations.
 
 Input: Now, generate a set of four social media posts for you from the statement.
-ChatGPT Output: Post 1: Celebrating Family and Food
+
+**Output: Post 1: Celebrating Family and Food**
 
 Growing up in a typical Asian-American household, I was taught to be comfortable in the kitchen from a young age. My Mom and paternal grandmother were my inspirations. Their love for cooking and passing down traditions has shaped my culinary journey. 🌸👩‍🍳 #FamilyTraditions #AsianAmericanHeritage #CookingWithLove
-Post 2: Honoring Mom's Intuitive Cooking
+
+**Post 2: Honoring Mom's Intuitive Cooking**
 
 My Mom never measured ingredients; she “measured from the heart.” Her cooking was always perfect, thanks to her intuition. Now, I'm on a mission to document all our family recipes, capturing those heart-measured moments. 💖📚 #HomeCooking #RecipePreservation #IntuitiveCooking
-Post 3: The Birth of Our Family Cookbook
+
+**Post 3: The Birth of Our Family Cookbook**
 
 I've spent countless hours reading recipe books and watching cooking channels, always present in the kitchen with my Mom. Today, I'm thrilled to share that I'm creating a recipe archive of all the dishes we’ve made over the years. This project has even inspired my Mom to track her ingredient ratios! 📖👩‍🍳 #FamilyCookbook #CulinaryJourney #RecipeArchive
-Post 4: A Fusion of Comfort and Culture
+
+**Post 4: A Fusion of Comfort and Culture**
 
 Our family cookbook is a blend of childhood favorites, early experiments, and new recipes we've learned. It's a taste of several Asian cultures, marrying to create the purest expression of comfort. I hope you enjoy these cherished recipes as much as we do. 🥢❤️ #ComfortFood #CulturalFusion #FamilyRecipes
 
 Input: Great! Now, save each post as a separate text file.
-ChatGPT Output: The four social media posts have been saved as separate text files. You can download them using the links below:
+
+Output: The four social media posts have been saved as separate text files. You can download them using the links below:
 
     Post 1
     Post 2
@@ -74,12 +80,11 @@ ChatGPT Output: The four social media posts have been saved as separate text fil
     Post 4 ​
 
 Input: Great! Thanks for these. However, I need you to zip up all of the files for me to download.
-ChatGPT Output: You can download the zipped file containing all the social media posts from the link below:
+Output: You can download the zipped file containing all the social media posts from the link below:
 
 Download Posts.zip`
 
 ***
-
 
 ### Media Manipulation (A Code Interpreter Use Case)
 ![the-bad-batch3x08_0016](https://github.com/user-attachments/assets/11374284-a10b-441e-8067-960149d9447c)
@@ -93,37 +98,37 @@ Download Posts.zip`
 
 Output: I have resized the images to the specified dimensions. Here are the new file paths for each resized image:
 
-    the-bad-batch3x08_0016.jpg:
+   1. **the-bad-batch3x08_0016.jpg:**
         800x450
         1024x576
         1280x720
         1920x1080
 
-    the-bad-batch3x08_0034.jpg:
+   2. **the-bad-batch3x08_0034.jpg:**
         800x450
         1024x576
         1280x720
         1920x1080
 
-    the-bad-batch3x08_0058.jpg:
+   3. **the-bad-batch3x08_0058.jpg:**
         800x450
         1024x576
         1280x720
         1920x1080
 
-    the-bad-batch3x08_0062.jpg:
+   4. **the-bad-batch3x08_0062.jpg:**
         800x450
         1024x576
         1280x720
         1920x1080
 
-    the-bad-batch3x08_0063.jpg:
+   5. **the-bad-batch3x08_0063.jpg:**
         800x450
         1024x576
         1280x720
         1920x1080
 
-    tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048.jpg:
+   6. **tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048.jpg:**
         800x450
         1024x576
         1280x720
