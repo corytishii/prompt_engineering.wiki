@@ -5,7 +5,7 @@
 
 
 ### Code Interpreter Use Cases
-[Family Cooking Legacy](https://chatgpt.com/share/aef8015b-a264-4ceb-b9cc-2ecefba20383)
+[Family Cooking Legacy!](https://chatgpt.com/share/aef8015b-a264-4ceb-b9cc-2ecefba20383)
 `Below is the entire conversation in case there was a loading issue.`
 `Input: Analyze this statement. "Growing up in a typical Asian-American household. I was taught at a young age to be extremely comfortable in the kitchen. As most kids with amazing, loving parents, nothing’s better than (food-wise) Mom’s or Dad’s home-cooking meals. 
 	My Mom (& paternal grandmother) are my inspirations for cooking. My maternal grandmother was an ok cook, but it wasn’t something she particularly enjoyed. This lack of enjoyment drove my Mom to become an excellent cook. She also had to out of necessity, she was the oldest child in the family, so she had to cook for her other three siblings. My mom didn’t tend to measure things, she “measured from the heart”, or “I’ll know it when it’s too much or too little”. Therefore writing recipes for her was virtually non-existent.
@@ -131,9 +131,19 @@ Output: I have resized the images to the specified dimensions. Here are the new 
 
 Feel free to download the resized images from the provided links. ​
 
+​Input: I will. Thank you so much for these. I need you to do something else before I download these. I need you to create a CSV file with a catalog of the images and the transformations applied to the images.
+
+Output: <img width="782" alt="Screenshot 2024-08-15 at 3 07 20 PM" src="https://github.com/user-attachments/assets/663a3170-b81a-4df0-9494-f6f8ce14fcca">
+I have created the CSV file with a catalog of the images and the transformations applied. You can download the file from the following link:
+
+Download Image Catalog ​(the link expired for some reason)
 ​`
+***
 
+### Problem Solving & Generating Qs
+[Building Plant Care Confidence](https://chatgpt.com/share/8a9df59e-3066-4744-9344-a02145d1470d)
 
+[Star Wars AI Questions](https://chatgpt.com/share/fe73ad45-733a-49ef-9f6d-5af56a3b46a1)
 
 ***
 
