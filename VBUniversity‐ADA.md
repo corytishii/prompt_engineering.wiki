@@ -128,7 +128,7 @@ Output: I have resized the images to the specified dimensions. Here are the new 
         1280x720
         1920x1080
 
-   tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048.jpg:
+   6. **tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048.jpg:**
         800x450
         1024x576
         1280x720
