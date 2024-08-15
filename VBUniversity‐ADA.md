@@ -85,10 +85,9 @@ Download Posts.zip`
 ![the-bad-batch3x08_0016](https://github.com/user-attachments/assets/11374284-a10b-441e-8067-960149d9447c)
 ![the-bad-batch3x08_0034](https://github.com/user-attachments/assets/267a59f4-b15f-4a5a-b2c2-b8b6ee3a3b81)
 ![the-bad-batch3x08_0058](https://github.com/user-attachments/assets/1fe70661-fe1c-4751-b5f5-0da193cce383)
-![the-bad-batch3x08_0062](https://github.com/user-attachments/assets/edc54755-fe30-40c7-aaf0-7bf63abec0e) 
-![the-bad-batch3x08_0063](https://github.com/user-attachments/assets/b56e4964-2d2f-45c7-9d69-9982ea9327ee)
-3)
-![tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048](https://github.com/user-attachments/assets/07af03a0-541a-46a5-b83e-d2703a5942d6)
+![the-bad-batch3x08_0062](https://github.com/user-attachments/assets/70c22967-f3c4-4bd1-b17b-1a572b418aad)
+![the-bad-batch3x08_0063](https://github.com/user-attachments/assets/cb6a76e0-37e7-4271-8a4a-f5a5c7570912)
+![tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048](https://github.com/user-attachments/assets/b6910b92-69a5-4358-a172-bd5e0212ab5b)
 
 
 
