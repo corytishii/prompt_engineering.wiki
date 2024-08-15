@@ -330,8 +330,18 @@ Incorporating this level of detail and personal touch into your blog post will n
 
 ***
 
+### Filtering & Maintaining Traceability
+[Sci-Fi Film Analysis](https://chatgpt.com/share/57e3bcb2-13d3-4218-89bd-543fef904d5d)
+
+***
+
+### Navs
+[Plant Nav](https://chatgpt.com/share/e4bb263b-02b2-4818-a8aa-1d7f226b7e64)
+
+
+***
+
 ### Zip File Experimentation
 
 ***
 [Almond Milk Info](https://chatgpt.com/share/5ce02c33-831e-4875-b826-ea9c53f09985)
-[Family Cooking Legacy](https://chatgpt.com/share/aef8015b-a264-4ceb-b9cc-2ecefba20383)
