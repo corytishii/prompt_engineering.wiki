@@ -5,6 +5,8 @@
 
 
 ### Code Interpreter Use Cases
+[Family Cooking Legacy](https://chatgpt.com/share/aef8015b-a264-4ceb-b9cc-2ecefba20383)
+`Below is the entire conversation in case there was a loading issue.`
 `Input: Analyze this statement. "Growing up in a typical Asian-American household. I was taught at a young age to be extremely comfortable in the kitchen. As most kids with amazing, loving parents, nothing’s better than (food-wise) Mom’s or Dad’s home-cooking meals. 
 	My Mom (& paternal grandmother) are my inspirations for cooking. My maternal grandmother was an ok cook, but it wasn’t something she particularly enjoyed. This lack of enjoyment drove my Mom to become an excellent cook. She also had to out of necessity, she was the oldest child in the family, so she had to cook for her other three siblings. My mom didn’t tend to measure things, she “measured from the heart”, or “I’ll know it when it’s too much or too little”. Therefore writing recipes for her was virtually non-existent.
 	However, that’s where I come in. I’ve spent a lot of time & energy reading recipe books among many other hobbies (the books were my reading material at night or in the bathroom, haha). I’ve also watched cooking channels for most of my life, & was a constant presence in the kitchen when my Mom was. When I told my Mom that I was writing a recipe archive of all of the recipes we’ve made over the years, she was thrilled. This also motivated her to keep track of the ratio of ingredients she was using for the various dishes.
@@ -79,7 +81,16 @@ Download Posts.zip`
 ***
 
 
-### Media Manipulation
+### Media Manipulation (A Code Interpreter Use Case)
+![the-bad-batch3x08_0016](https://github.com/user-attachments/assets/11374284-a10b-441e-8067-960149d9447c)
+![the-bad-batch3x08_0034](https://github.com/user-attachments/assets/267a59f4-b15f-4a5a-b2c2-b8b6ee3a3b81)
+![the-bad-batch3x08_0058](https://github.com/user-attachments/assets/1fe70661-fe1c-4751-b5f5-0da193cce383)
+![the-bad-batch3x08_0062](https://github.com/user-attachments/assets/edc54755-fe30-40c7-aaf0-7bf63abec0e
+![the-bad-batch3x08_0063](https://github.com/user-attachments/assets/b56e4964-2d2f-45c7-9d69-9982ea9327ee)
+3)
+![tumblr_f1204cc1a0383bd2fdc471acdc4781b4_5023c1de_2048](https://github.com/user-attachments/assets/07af03a0-541a-46a5-b83e-d2703a5942d6)
+
+
 
 ***
 
