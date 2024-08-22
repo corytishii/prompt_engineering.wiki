@@ -22,3 +22,4 @@
 [Claude](https://claude.ai/chat/7c764585-95ed-47d3-9b6d-ea6649d5dd09)
 
 ## Predictions
+[Survey Response Analysis](https://chatgpt.com/share/16fe5ab7-bbaa-4bde-b64a-09269ceab25d)
