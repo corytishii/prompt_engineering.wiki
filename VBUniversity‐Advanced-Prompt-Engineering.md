@@ -27,3 +27,10 @@
 ## New Tasks: Input/Output Prefixes
 [Input Prefixes](https://chatgpt.com/share/f2bbb682-3d97-4539-b9a7-ea3506741190)
 [Dish Output](https://chatgpt.com/share/d82a3135-a3a0-4dba-8bf4-f39d74b67c11)
+
+***
+
+# (4)-Reporting
+## Public Data, Template p. & Markdown
+[Mark Syntax EX:](https://chatgpt.com/share/e4097ed0-b127-48d1-8241-c9338713e283)
+[Stanford University Facts](https://chatgpt.com/share/416f79f8-d447-4910-b590-30cc1e16534e)
