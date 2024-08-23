@@ -1,4 +1,4 @@
-# Thinking More
+# (2)-Thinking More
 ## Multiple Perspectives
 [Superfood Cookie Part 1](https://chatgpt.com/share/242b0670-e5fc-44d9-9ee7-879dcc5f346f)
 [Superfood Cookie Part 2](https://chatgpt.com/share/949388cf-8835-4366-8f1f-0b6a0722f6f5)
@@ -16,12 +16,14 @@
 
 ***
 
-# Training
+# (3)-Training
 ## Clustering
 [Travel Food Preferences Analysis](https://chatgpt.com/share/a84767be-f103-4835-a3fc-8412d302be67)
-[Claude](https://claude.ai/chat/7c764585-95ed-47d3-9b6d-ea6649d5dd09)
+[Claude Version](https://claude.ai/chat/7c764585-95ed-47d3-9b6d-ea6649d5dd09)
 
 ## Predictions
 [Survey Response Analysis](https://chatgpt.com/share/16fe5ab7-bbaa-4bde-b64a-09269ceab25d)
 
 ## New Tasks: Input/Output Prefixes
+[Input Prefixes](https://chatgpt.com/share/f2bbb682-3d97-4539-b9a7-ea3506741190)
+[Dish Output](https://chatgpt.com/share/d82a3135-a3a0-4dba-8bf4-f39d74b67c11)
