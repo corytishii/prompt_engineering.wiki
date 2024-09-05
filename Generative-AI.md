@@ -11,7 +11,6 @@
 
 ***
 ### Gemini-Google
-![](Google's Gemini)
 <img width="1440" alt="Screenshot 2024-09-05 at 4 40 01 PM" src="https://github.com/user-attachments/assets/9d8ffcda-a211-4d08-8ec2-533562ac1e56">
 <img width="1121" alt="Screenshot 2024-09-05 at 4 40 15 PM" src="https://github.com/user-attachments/assets/f1c49ee0-fdc3-42a8-b648-ed6e1c8813b9">
 ![Uploading Screenshot 2024-09-05 at 4.40.15 PM.png…]()
