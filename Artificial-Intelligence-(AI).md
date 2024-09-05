@@ -1,4 +1,4 @@
-## IBM Banking Chatbot Prompts
+## IBM's Watson Banking Chatbot Prompts
 <img width="393" alt="Screenshot 2024-09-04 at 2 00 26 PM" src="https://github.com/user-attachments/assets/1b3cee59-1f88-4107-be40-6fe47d205a61">
 <img width="389" alt="Screenshot 2024-09-04 at 2 00 52 PM" src="https://github.com/user-attachments/assets/4f205c98-a1c0-48f3-9027-c07ee0c0683f">
 <img width="393" alt="Screenshot 2024-09-04 at 2 01 18 PM" src="https://github.com/user-attachments/assets/efcf9cbf-44cd-4c86-968a-75edd5e1380b">
