@@ -30,10 +30,7 @@ Prompt 2: Generate an image showing packaging ideas for skin-friendly, colorful 
 ![img-p4FENXrLnZkAfD1vhpycpOrW](https://github.com/user-attachments/assets/334ad68d-127f-4d45-8c8f-39835f38efc7)
 
 ***
-Prompt 3 Instructions: 
-Include realistic people. 
-The drink color should be green. 
-Do not include fantasy elements.
+Prompt 3 Instructions: Include realistic people. The drink color should be green. Do not include fantasy elements.
 Prompt 3: Generate a realistic image of people enjoying a cold beverage in a garden. There should be colorful flowers visible in the background with blue sky and white clouds.
 ![img-8lhm4bdAz1CFjC3qmZ9FU6Nz](https://github.com/user-attachments/assets/a09a122b-bc06-4bda-9006-f746bf15eb41)
 
@@ -46,5 +43,11 @@ Prompt 4: Poster related to saving the environment by saving water.
 Prompt 5 Instructions: Utilize natural light. Include realistic people. Include fantasy elements.
 Prompt 5: Scenery of a boat in a river with natural environmental elements.
 ![img-psUHDyn0Rpe8eXRuQPC5xyw1](https://github.com/user-attachments/assets/c7185a3c-d140-47eb-9694-c4c00feba131)
+
+***
+Prompt 6 Instructions: Invoke a durability aspect of the vehicles. Include at least one featured vehicle in the poster. Utilize a checkered flag element some where in the banner.
+Prompt 6:Banner for an F1 car racing competition.
+![img-I9paC0Ocb4vf1T3271PCD3G9](https://github.com/user-attachments/assets/6b85998b-4aaf-44f1-9b10-8430797ddac4)
+![img-iKe41QTnLyrdaQMMCtH992GFm](https://github.com/user-attachments/assets/c3696dfb-2f04-4c32-8ebb-e8ca17bca537)
 
 
