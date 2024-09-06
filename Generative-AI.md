@@ -22,4 +22,9 @@ Prompt Instructions: Use the text box available at the bottom of the page to wri
 Prompt: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
 Include cinematic style.
 Do not include inaccurate proportions, unrealistic colors, or fantasy elements.
-Generated Image: ![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
+![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
+
+***
+Prompt Instructions: Include only oval-shaped soaps.
+Prompt: Generate an image showing packaging ideas for skin-friendly, colorful organic soaps.
+![img-p4FENXrLnZkAfD1vhpycpOrW](https://github.com/user-attachments/assets/334ad68d-127f-4d45-8c8f-39835f38efc7)
