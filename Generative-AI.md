@@ -17,14 +17,31 @@
 
 ***
 ### Additional DALL*E Requests
-Prompt Instructions: Use the text box available at the bottom of the page to write the prompts and converse with the chat system.
+Prompt 1 Instructions: Use the text box available at the bottom of the page to write the prompts and converse with the chat system.
 
-Prompt: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
+Prompt 1: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
 Include cinematic style.
 Do not include inaccurate proportions, unrealistic colors, or fantasy elements.
 ![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
 
 ***
-Prompt Instructions: Include only oval-shaped soaps.
-Prompt: Generate an image showing packaging ideas for skin-friendly, colorful organic soaps.
+Prompt 2 Instructions: Include only oval-shaped soaps.
+Prompt 2: Generate an image showing packaging ideas for skin-friendly, colorful organic soaps.
 ![img-p4FENXrLnZkAfD1vhpycpOrW](https://github.com/user-attachments/assets/334ad68d-127f-4d45-8c8f-39835f38efc7)
+
+***
+Prompt 3 Instructions: Include realistic people. The drink color should be green. Do not include fantasy elements.
+Prompt 3: Generate a realistic image of people enjoying a cold beverage in a garden. There should be colorful flowers visible in the background with blue sky and white clouds.
+![img-8lhm4bdAz1CFjC3qmZ9FU6Nz](https://github.com/user-attachments/assets/a09a122b-bc06-4bda-9006-f746bf15eb41)
+
+***
+Prompt 4 Instructions: Include 3D Graphic Design elements. Do not include fantasy elements.
+Prompt 4: Poster related to saving the environment by saving water.
+![img-8xqX4APEzWkO0eg5TGq8AisW](https://github.com/user-attachments/assets/5dbdbb62-280b-4b43-af63-e1cdacbc0d95)
+
+***
+Prompt 5 Instructions: Utilize natural light. Include realistic people. Include fantasy elements.
+Prompt 5: Scenery of a boat in a river with natural environmental elements.
+![img-psUHDyn0Rpe8eXRuQPC5xyw1](https://github.com/user-attachments/assets/c7185a3c-d140-47eb-9694-c4c00feba131)
+
+
