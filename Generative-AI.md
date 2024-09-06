@@ -30,7 +30,10 @@ Prompt 2: Generate an image showing packaging ideas for skin-friendly, colorful 
 ![img-p4FENXrLnZkAfD1vhpycpOrW](https://github.com/user-attachments/assets/334ad68d-127f-4d45-8c8f-39835f38efc7)
 
 ***
-Prompt 3 Instructions: Include realistic people. The drink color should be green. Do not include fantasy elements.
+Prompt 3 Instructions: 
+Include realistic people. 
+The drink color should be green. 
+Do not include fantasy elements.
 Prompt 3: Generate a realistic image of people enjoying a cold beverage in a garden. There should be colorful flowers visible in the background with blue sky and white clouds.
 ![img-8lhm4bdAz1CFjC3qmZ9FU6Nz](https://github.com/user-attachments/assets/a09a122b-bc06-4bda-9006-f746bf15eb41)
 
