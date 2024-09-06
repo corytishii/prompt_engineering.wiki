@@ -22,5 +22,4 @@ Prompt Instructions: Use the text box available at the bottom of the page to wri
 Prompt: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
 Include cinematic style.
 Do not include inaccurate proportions, unrealistic colors, or fantasy elements.
-Generated Image: 
-![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
+Generated Image: ![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
