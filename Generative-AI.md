@@ -14,3 +14,13 @@
 <img width="1440" alt="Screenshot 2024-09-05 at 4 40 01 PM" src="https://github.com/user-attachments/assets/9d8ffcda-a211-4d08-8ec2-533562ac1e56">
 <img width="1121" alt="Screenshot 2024-09-05 at 4 40 15 PM" src="https://github.com/user-attachments/assets/f1c49ee0-fdc3-42a8-b648-ed6e1c8813b9">
 ![Uploading Screenshot 2024-09-05 at 4.40.15 PM.png…]()
+
+***
+### Additional DALL*E Requests
+Prompt Instructions: Use the text box available at the bottom of the page to write the prompts and converse with the chat system.
+
+Prompt: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
+Include cinematic style.
+Do not include inaccurate proportions, unrealistic colors, or fantasy elements.
+Generated Image: 
+![img-8MFW7wrk1G6aMmnCeqf3q9Jw](https://github.com/user-attachments/assets/ffbe65ce-a24c-4d10-a0cf-338ab3ee5d68)
