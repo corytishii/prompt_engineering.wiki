@@ -16,7 +16,7 @@
 ![Uploading Screenshot 2024-09-05 at 4.40.15 PM.png…]()
 
 ***
-### Additional DALL*E Requests
+### Additional DALL·E 3 Requests
 Prompt 1 Instructions: Use the text box available at the bottom of the page to write the prompts and converse with the chat system.
 
 Prompt 1: Create a captivating and scientifically accurate image of the solar system. Include depictions of the sun and the planets.
