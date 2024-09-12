@@ -2,6 +2,16 @@
 ## Welcome to my Portfolio. Here is are my projects showcasing LLM's, Machine Learning, and NLPs.
 
 ### Being able to communicate efficiently is vital to our work.
+`Machine Learning` is a core element of almost every aspect of AI. I'm currently obtaining my repertoire of all machine learning aspects.  
+
+***
+## Python and Jupyter Notebooks
+`#This is  a 'Code' Cell
+print("This is  code cell")`
+
+`# print statements
+variable = "right in the strings!"
+print(f"f strings allow you to embed variables {variable}")`
 
 ## Created Prompts:
 LM Tokenization [List 1](https://chatgpt.com/share/e935b869-9c9c-42e5-b621-247e423e30ed)
