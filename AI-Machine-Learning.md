@@ -110,3 +110,48 @@ _Code is found in the `Code`section, titled `gradientdescent_linearregression`
 
 _Code is found in the `Code`section, titled `NumPy_Vectorization`
 https://github.com/corytishii/prompt_engineering/commit/f3ac881b5c4c442c36d732d195492a492af50e43
+
+***
+
+### Multiple Variable Linear Regression
+
+>`Notation`
+<img width="736" alt="Screenshot 2024-09-14 at 4 25 22 PM" src="https://github.com/user-attachments/assets/124f9b9a-bfb1-4852-914c-086e2bc21772">
+
+>`Problem Statement`
+<img width="543" alt="Screenshot 2024-09-14 at 4 25 35 PM" src="https://github.com/user-attachments/assets/eae398e8-4335-4b3e-bd1e-4bda6a13c1fa">
+
+>`Matrix X containing examples`
+<img width="867" alt="Screenshot 2024-09-14 at 4 25 50 PM" src="https://github.com/user-attachments/assets/c81629dd-6d03-45ed-b7df-1554fadccf3e">
+
+>`Parameter vector w, b`
+<img width="123" alt="Screenshot 2024-09-14 at 4 26 06 PM" src="https://github.com/user-attachments/assets/e01fb19a-daa1-42c2-8a74-02c5272e0787">
+
+>`Model Prediction With Multiple Variables`
+<img width="653" alt="Screenshot 2024-09-14 at 4 26 20 PM" src="https://github.com/user-attachments/assets/d5cfbedb-2c17-4fd6-995c-3c0dbde3e135">
+
+>`Single Prediction element by element`
+The shape of `x_vec`. It is a 1-D NumPy vector with 4 elements, (4,). The result, `f_wb` is a scalar.
+
+>`Compute Cost With Multiple Variables`
+<img width="996" alt="Screenshot 2024-09-14 at 4 26 46 PM" src="https://github.com/user-attachments/assets/be9a3d62-fba6-45f6-954c-ec7d14c9820a">
+
+>`Gradient Descent With Multiple Variables`
+<img width="669" alt="Screenshot 2024-09-14 at 4 26 59 PM" src="https://github.com/user-attachments/assets/fe3c3cd3-eab0-4cb3-a52e-26a502fb4dbe">
+
+>`Compute Gradient with Multiple Variables`
+* outer loop over all m examples.
+<img width="630" alt="Screenshot 2024-09-14 at 4 27 10 PM" src="https://github.com/user-attachments/assets/ccfeca96-7e7a-4eb2-9bf9-a3074a48cabd">
+**Expected Result:**
+dj_db at initial w,b: -1.6739251122999121e-06
+dj_dw at initial w,b:
+[-2.73e-03 -6.27e-06 -2.22e-06 -6.92e-05] 
+
+**Expected Result:**
+b,w found by gradient descent: -0.00,[ 0.2 0. -0.01 -0.07]
+prediction: 426.19, target value: 460
+prediction: 286.17, target value: 232
+prediction: 171.47, target value: 178 
+
+
+_Code is found in the `Code`section, titled ``
