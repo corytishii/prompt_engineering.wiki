@@ -85,4 +85,5 @@ _Code is found in the `Code`section, titled `Cost_Function`._
 
 *The graph shows 𝑤's progression over the first few steps of gradient descent. 𝑤 oscillates from positive to negative and cost grows rapidly. Gradient Descent is operating on both 𝑤 and 𝑏 simultaneously, so one needs the 3-D plot on the right for the complete picture.
 
-_Code is found in the `Code`section, titled `[gradientdescent_linearregression](https://github.com/corytishii/prompt_engineering/commit/9ba04032d8a7b63250603a19ca2f03918e4e5b37)`._
+_Code is found in the `Code`section, titled `gradientdescent_linearregression`
+(https://github.com/corytishii/prompt_engineering/commit/9ba04032d8a7b63250603a19ca2f03918e4e5b37)._
