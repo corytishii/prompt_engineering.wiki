@@ -1,20 +1,22 @@
 # Machine Learning
+## These are a collection of various Machine Learning algorithms that I've learned over the last two years. They're organized by section and are labeled as such.
 
 ### Model Representation & Linear Regression
 
 `Model Function`
 <img width="626" alt="Screenshot 2024-09-12 at 3 31 23 PM" src="https://github.com/user-attachments/assets/533ef8ae-3ce1-4763-91ba-a00276912b3a">
 
-`Notations`
+>`Notations`
 <img width="736" alt="Screenshot 2024-09-12 at 3 31 35 PM" src="https://github.com/user-attachments/assets/23513822-da1f-4d2a-b75e-fe144ef0dae7">
 
-`Problem Statement`
+>`Problem Statement`
 <img width="374" alt="Screenshot 2024-09-12 at 3 31 48 PM" src="https://github.com/user-attachments/assets/159b84e1-eae3-40d0-ab7a-49005c9bb13e">
 <img width="262" alt="Screenshot 2024-09-12 at 3 31 53 PM" src="https://github.com/user-attachments/assets/3bbcc3ac-8871-4f94-8ee4-656b1d57e1ec">
 
-`Model Function`
+>`Model Function`
 <img width="372" alt="Screenshot 2024-09-12 at 3 32 09 PM" src="https://github.com/user-attachments/assets/d7addbcc-9a5c-454c-804a-3a31bc4ab9ea">
 
+_Code is found in the `Wiki`section, titled `ModelRepresentation_LinearRegression._
 ***
 
 ### Cost Function
@@ -22,17 +24,65 @@
 ### The `cost` function for linear regression with one variable.
 <img width="962" alt="Screenshot 2024-09-12 at 4 38 41 PM" src="https://github.com/user-attachments/assets/c6bf4081-7a45-433d-b6f3-2fae1af7bf06">
 
-`Problem Statement`
+>`Problem Statement`
 <img width="254" alt="Screenshot 2024-09-12 at 4 38 56 PM" src="https://github.com/user-attachments/assets/9b04fa5d-1e96-49fb-8022-52f79a225b9d">
 
-`Computing Cost`
+>`Computing Cost`
 <img width="993" alt="Screenshot 2024-09-12 at 4 39 17 PM" src="https://github.com/user-attachments/assets/14bcf720-cc77-4a39-853b-67fa4e9aea30">
 *𝑓𝑤,𝑏(𝑥(𝑖)) is our prediction for example 𝑖 using parameters 𝑤,𝑏. 
 *(𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2 is the squared difference between the target value and the prediction. 
 *These differences are summed over all the `𝑚` examples and divided by `2m` to produce the cost, 𝐽(𝑤,𝑏). 
 
-`Cost Function Intuition`
+>`Cost Function Intuition`
 <img width="371" alt="Screenshot 2024-09-12 at 4 39 34 PM" src="https://github.com/user-attachments/assets/9841808e-cf95-4513-9391-ad4e84f4a181">
 *Finding a model 𝑓𝑤,𝑏(𝑥)=𝑤𝑥+𝑏, with parameters 𝑤,𝑏, which will accurately predict house values given an input 𝑥. The cost is a measure of how accurate the model is on the training data.
 *This shows that if 𝑤 and 𝑏 can be selected such that the predictions 𝑓𝑤,𝑏(𝑥) match the target data 𝑦, the (𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2 term will be zero and the cost minimized. 
 
+_Code is found in the `Wiki`section, titled `Cost_Function`._
+
+***
+
+`Gradient Descent Algorithm for Linear Regression`
+<img width="803" alt="Screenshot 2024-09-13 at 5 03 57 PM" src="https://github.com/user-attachments/assets/15222b78-fc5e-4d84-94a3-14b9b7e868b6">
+
+>`Problem Statement`
+<img width="253" alt="Screenshot 2024-09-13 at 5 07 09 PM" src="https://github.com/user-attachments/assets/7339ac46-11e3-4518-9199-2152390f1c9a">
+
+>`Gradient Descent Summary`
+<img width="993" alt="Screenshot 2024-09-13 at 5 15 46 PM" src="https://github.com/user-attachments/assets/563f306b-650d-4012-8579-77c922114ca5">
+
+>`Implementing Gradient Descent`
+### Needing three functions, to implement a gradient descent algorithm for one feature.
+
+* `compute_gradient` implementing equation (4) and (5) above
+* `compute_cost` implementing equation (2) above (code from previous section above)
+* `gradient_descent`, utilizing compute_gradient and compute_cost
+
+>_Conventions:_
+* The naming of python variables containing partial derivatives follows this pattern, <img width="46" alt="Screenshot 2024-09-13 at 5 22 42 PM" src="https://github.com/user-attachments/assets/52f8ea54-02e5-4757-8df8-5a316034d671"> will be dj_db.
+* w.r.t is With Respect To, as in partial derivative of 𝐽(𝑤𝑏) With Respect To 𝑏.
+
+>`compute_gradient`
+* `compute_gradient` implements (4) and (5) above and returns <img width="92" alt="Screenshot 2024-09-13 at 5 24 41 PM" src="https://github.com/user-attachments/assets/066186f9-bc8a-4886-b9b1-7e73f1027a17">. The embedded comments describe the operations.
+
+<img width="348" alt="Screenshot 2024-09-13 at 5 08 18 PM" src="https://github.com/user-attachments/assets/5130d756-2b9e-48a6-9d50-11d607780355">
+* They described how gradient descent utilizes the partial derivative of the cost with respect to a parameter at a point to update that parameter.
+* Using the `compute_gradient` function to find and plot some partial derivatives of our cost function relative to one of the parameters, 𝑤0.
+
+<img width="981" alt="Screenshot 2024-09-13 at 5 08 34 PM" src="https://github.com/user-attachments/assets/3c0da7f9-1dda-4783-9ee0-87c97582bfda">
+
+>`Gradient Descent`
+<img width="313" alt="Screenshot 2024-09-13 at 5 08 50 PM" src="https://github.com/user-attachments/assets/14fecdac-b80c-463f-b08a-0f9eb00bb876">
+
+* The cost starts large and rapidly declines as described.
+* The partial derivatives, dj_dw, and dj_db also get smaller, rapidly at first and then more slowly. As shown in the diagram, as the process nears the 'bottom of the bowl' progress is slower due to the smaller value of the derivative at that point.
+* The progress slows though the learning rate, alpha, remains fixed
+
+>`Increased Learning Rate`
+<img width="336" alt="Screenshot 2024-09-13 at 5 09 10 PM" src="https://github.com/user-attachments/assets/f9f97a5b-24d0-471a-abe0-7afd6a026233">
+
+*𝑤 and 𝑏 are bouncing back and forth between positive and negative with the absolute value increasing with each iteration. Each iteration  <img width="46" alt="Screenshot 2024-09-13 at 5 22 42 PM" src="https://github.com/user-attachments/assets/d10b8a67-ddc0-4093-ae9f-e197c6bfbfa6"> changes sign and cost is increasing rather than decreasing. This is a clear sign that the learning rate is too large and the solution is diverging.
+
+*The graph shows 𝑤's progression over the first few steps of gradient descent. 𝑤 oscillates from positive to negative and cost grows rapidly. Gradient Descent is operating on both 𝑤 and 𝑏 simultaneously, so one needs the 3-D plot on the right for the complete picture.
+
+_Code is found in the `Wiki`section, titled ``._
