@@ -94,5 +94,19 @@ _Code is found in the `Code`section, titled `gradientdescent_linearregression`
 ***
 
 ### NumPy & vectorization
-_Code is found in the `Code`section, titled `[NumPy_Vectorization]`
+>`Vectors - Abstract`
+<img width="346" alt="Screenshot 2024-09-13 at 7 51 58 PM" src="https://github.com/user-attachments/assets/55abf412-4723-49d6-acac-e339273d5b38">
+
+>`Vector Vector dot product`
+<img width="670" alt="Screenshot 2024-09-13 at 7 52 13 PM" src="https://github.com/user-attachments/assets/4e0f0873-6c2b-4011-8090-8165e3eac416">
+<img width="94" alt="Screenshot 2024-09-13 at 7 52 22 PM" src="https://github.com/user-attachments/assets/bb3112f8-c0f6-4d0d-8278-ab19d74a2063">
+
+>`Matrices - Abstract`
+<img width="903" alt="Screenshot 2024-09-13 at 7 52 36 PM" src="https://github.com/user-attachments/assets/e9e30376-d65b-4d42-9ab4-38930f04f8d6">
+
+>a = np.arange(6).reshape(-1, 2) (_This line of code first created a 1-D Vector of six elements. It then reshaped that vector into a 2-D array using the reshape command. This could have been written_)
+>a = np.arange(6).reshape(3, 2) (_To arrive at the same 3 row, 2 column array. The -1 argument tells the routine to compute the number of rows given the size of the array and the number of columns._)
+
+
+_Code is found in the `Code`section, titled `NumPy_Vectorization`
 https://github.com/corytishii/prompt_engineering/commit/f3ac881b5c4c442c36d732d195492a492af50e43
