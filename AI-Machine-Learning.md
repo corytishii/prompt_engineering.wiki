@@ -154,5 +154,5 @@ prediction: 286.17, target value: 232
 prediction: 171.47, target value: 178 
 
 
-_Code is found in the `Code`section, titled ``
+_Code is found in the `Code`section, titled `multiplevariable_linearregression`
 https://github.com/corytishii/prompt_engineering/commit/adf1a508a0c04fe0b0356aa0493a5386799da4b3
