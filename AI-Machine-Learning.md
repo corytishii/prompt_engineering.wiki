@@ -18,6 +18,7 @@
 
 _Code is found in the `Code`section, titled `ModelRepresentation_LinearRegression`.
 (https://github.com/corytishii/prompt_engineering/commit/794cc06712dcdd03bfabb299207ef5f2d7d77815)_
+
 ***
 
 ### Cost Function
@@ -44,7 +45,7 @@ _Code is found in the `Code`section, titled `Cost_Function`
 
 ***
 
-`Gradient Descent Algorithm for Linear Regression`
+## Gradient Descent Algorithm for Linear Regression
 <img width="803" alt="Screenshot 2024-09-13 at 5 03 57 PM" src="https://github.com/user-attachments/assets/15222b78-fc5e-4d84-94a3-14b9b7e868b6">
 
 >`Problem Statement`
@@ -89,3 +90,7 @@ _Code is found in the `Code`section, titled `Cost_Function`
 
 _Code is found in the `Code`section, titled `gradientdescent_linearregression`
 (https://github.com/corytishii/prompt_engineering/commit/9ba04032d8a7b63250603a19ca2f03918e4e5b37)._
+
+***
+
+### NumPy & vectorization
