@@ -94,5 +94,5 @@ _Code is found in the `Code`section, titled `gradientdescent_linearregression`
 ***
 
 ### NumPy & vectorization
-_Code is found in the `Code`section, titled ``
+_Code is found in the `Code`section, titled `[NumPy_Vectorization]`
 https://github.com/corytishii/prompt_engineering/commit/f3ac881b5c4c442c36d732d195492a492af50e43
