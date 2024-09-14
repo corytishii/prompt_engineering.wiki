@@ -16,7 +16,7 @@
 >`Model Function`
 <img width="372" alt="Screenshot 2024-09-12 at 3 32 09 PM" src="https://github.com/user-attachments/assets/d7addbcc-9a5c-454c-804a-3a31bc4ab9ea">
 
-_Code is found in the `Wiki`section, titled `ModelRepresentation_LinearRegression._
+_Code is found in the `Code`section, titled `ModelRepresentation_LinearRegression._
 ***
 
 ### Cost Function
@@ -38,7 +38,7 @@ _Code is found in the `Wiki`section, titled `ModelRepresentation_LinearRegressio
 *Finding a model 𝑓𝑤,𝑏(𝑥)=𝑤𝑥+𝑏, with parameters 𝑤,𝑏, which will accurately predict house values given an input 𝑥. The cost is a measure of how accurate the model is on the training data.
 *This shows that if 𝑤 and 𝑏 can be selected such that the predictions 𝑓𝑤,𝑏(𝑥) match the target data 𝑦, the (𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2 term will be zero and the cost minimized. 
 
-_Code is found in the `Wiki`section, titled `Cost_Function`._
+_Code is found in the `Code`section, titled `Cost_Function`._
 
 ***
 
@@ -85,4 +85,4 @@ _Code is found in the `Wiki`section, titled `Cost_Function`._
 
 *The graph shows 𝑤's progression over the first few steps of gradient descent. 𝑤 oscillates from positive to negative and cost grows rapidly. Gradient Descent is operating on both 𝑤 and 𝑏 simultaneously, so one needs the 3-D plot on the right for the complete picture.
 
-_Code is found in the `Wiki`section, titled ``._
+_Code is found in the `Code`section, titled ``._
