@@ -39,7 +39,8 @@ _Code is found in the `Code`section, titled `ModelRepresentation_LinearRegressio
 *Finding a model 𝑓𝑤,𝑏(𝑥)=𝑤𝑥+𝑏, with parameters 𝑤,𝑏, which will accurately predict house values given an input 𝑥. The cost is a measure of how accurate the model is on the training data.
 *This shows that if 𝑤 and 𝑏 can be selected such that the predictions 𝑓𝑤,𝑏(𝑥) match the target data 𝑦, the (𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2 term will be zero and the cost minimized. 
 
-_Code is found in the `Code`section, titled `Cost_Function`._
+_Code is found in the `Code`section, titled `Cost_Function`
+(https://github.com/corytishii/prompt_engineering/commit/12dd37aafb9902b1c64fd6a6295eb2a63e0bbc66)._
 
 ***
 
