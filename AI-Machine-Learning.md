@@ -16,7 +16,8 @@
 >`Model Function`
 <img width="372" alt="Screenshot 2024-09-12 at 3 32 09 PM" src="https://github.com/user-attachments/assets/d7addbcc-9a5c-454c-804a-3a31bc4ab9ea">
 
-_Code is found in the `Code`section, titled `ModelRepresentation_LinearRegression._
+_Code is found in the `Code`section, titled `ModelRepresentation_LinearRegression`.
+(https://github.com/corytishii/prompt_engineering/commit/794cc06712dcdd03bfabb299207ef5f2d7d77815)_
 ***
 
 ### Cost Function
