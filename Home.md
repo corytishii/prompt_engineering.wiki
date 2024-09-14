@@ -6,8 +6,6 @@
 
 ***
 ## Python and Jupyter Notebooks
-`#This is  a 'Code' Cell
-print("This is  code cell")`
 [For easier access to my Machine Learning findings](https://github.com/corytishii/prompt_engineering/wiki/AI-Machine-Learning)
 
 `# print statements
