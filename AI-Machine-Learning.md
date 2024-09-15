@@ -156,3 +156,43 @@ prediction: 171.47, target value: 178
 
 _Code is found in the `Code`section, titled `multiplevariable_linearregression`
 https://github.com/corytishii/prompt_engineering/commit/adf1a508a0c04fe0b0356aa0493a5386799da4b3
+
+***
+
+###  Feature scaling and Learning Rate (Multi-variable)
+
+>`Notation`
+<img width="729" alt="Screenshot 2024-09-14 at 5 40 13 PM" src="https://github.com/user-attachments/assets/8199fded-a7d4-4b97-9dbb-d975f511d08f">
+
+>`Problem Statement - Dataset`
+<img width="772" alt="Screenshot 2024-09-14 at 5 40 22 PM" src="https://github.com/user-attachments/assets/46227410-f220-4d60-8c85-cc016aee3cc5">
+
+>`Gradient Descent w/ Multiple Variables`
+<img width="983" alt="Screenshot 2024-09-14 at 5 40 36 PM" src="https://github.com/user-attachments/assets/7c9944bc-b55c-47ba-ace7-e6a0491f2c46">
+
+>`Gradient Descent w/ Multiple Variables`
+* `m` is the number of training examples in the data set
+* 𝑓𝐰,𝑏(𝐱(𝑖)) is the model's prediction, while 𝑦(𝑖) is the target value
+
+>`Learning Rate`
+<img width="968" alt="Screenshot 2024-09-14 at 5 40 49 PM" src="https://github.com/user-attachments/assets/432565ec-ea62-4f2e-8f97-cd1badfc55d8">
+* 𝛼= 9.9e-7
+
+>`Feature Scaling`
+<img width="976" alt="Screenshot 2024-09-14 at 5 41 09 PM" src="https://github.com/user-attachments/assets/0aa4b314-39fb-4859-8715-115ee4e278e3"> 
+_Details_
+* Feature scaling, essentially dividing each positive feature by its maximum value, or more generally, rescale each feature by both its minimum and maximum values using (x-min)/(max-min). Both ways normalizes features to the range of -1 and 1, where the former method works for positive features which is simple and serves well for the lecture's example, and the latter method works for any features.
+<img width="375" alt="Screenshot 2024-09-14 at 5 41 27 PM" src="https://github.com/user-attachments/assets/b71579a2-84b2-4f5b-8d85-53a38eb9a9c3">
+
+>`z-score normalization`
+*After z-score normalization, all features will have a mean of 0 and a standard deviation of 1.
+<img width="991" alt="Screenshot 2024-09-14 at 5 41 39 PM" src="https://github.com/user-attachments/assets/cf7777a1-6d44-484d-8f5c-f91c095aba38">
+***Implementation Note:** When normalizing the features, it is important to store the values used for normalization - the mean value and the standard deviation used for the computations. After learning the parameters from the model, we often want to predict the prices of houses we have not seen before. Given a new x value (living room area and number of bed- rooms), we must first normalize x using the mean and standard deviation that we had previously computed from the training set.
+
+>`Cost Contours`
+<img width="244" alt="Screenshot 2024-09-14 at 5 42 06 PM" src="https://github.com/user-attachments/assets/57233015-2e29-4abd-89fc-370920905308">
+*Another way to view feature scaling is in terms of the cost contours. When feature scales do not match, the plot of cost versus parameters in a contour plot is asymmetric. 
+*the scale of the parameters is matched. The left plot is the cost contour plot of w[0], the square feet versus w[1], the number of bedrooms before normalizing the features. The plot is so asymmetric, the curves completing the contours are not visible. In contrast, when the features are normalized, the cost contour is much more symmetric. The result is that updates to parameters during gradient descent can make equal progress for each parameter. 
+
+_Code is found in the `Code`section, titled ``
+https://github.com/corytishii/prompt_engineering/commit/adf1a508a0c04fe0b0356aa0493a5386799da4b3
