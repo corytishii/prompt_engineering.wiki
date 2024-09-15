@@ -194,5 +194,6 @@ _Details_
 *Another way to view feature scaling is in terms of the cost contours. When feature scales do not match, the plot of cost versus parameters in a contour plot is asymmetric. 
 *the scale of the parameters is matched. The left plot is the cost contour plot of w[0], the square feet versus w[1], the number of bedrooms before normalizing the features. The plot is so asymmetric, the curves completing the contours are not visible. In contrast, when the features are normalized, the cost contour is much more symmetric. The result is that updates to parameters during gradient descent can make equal progress for each parameter. 
 
-_Code is found in the `Code`section, titled ``
-https://github.com/corytishii/prompt_engineering/commit/adf1a508a0c04fe0b0356aa0493a5386799da4b3
+_Code is found in the `Code`section, titled `featurescaling_learningratemv`
+https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c54073965085e47f804026ff65
+
