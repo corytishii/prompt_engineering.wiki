@@ -197,3 +197,12 @@ _Details_
 _Code is found in the `Code`section, titled `featurescaling_learningratemv`
 https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c54073965085e47f804026ff65
 
+***
+
+### Feature Engineering and Polynomial Regression
+<img width="952" alt="Screenshot 2024-09-14 at 6 43 57 PM" src="https://github.com/user-attachments/assets/0c2d0f9e-6647-4905-9545-1e10d1c14d8b">
+
+>`Quick Overview`
+<img width="639" alt="Screenshot 2024-09-14 at 6 44 16 PM" src="https://github.com/user-attachments/assets/febeb652-a5e4-4228-8258-61f4f5d60b64">
+
+_Code is found in the `Code`section, titled ``
