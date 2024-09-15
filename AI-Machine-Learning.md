@@ -205,4 +205,7 @@ https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c540739650
 >`Quick Overview`
 <img width="639" alt="Screenshot 2024-09-14 at 6 44 16 PM" src="https://github.com/user-attachments/assets/febeb652-a5e4-4228-8258-61f4f5d60b64">
 
+<img width="981" alt="Screenshot 2024-09-14 at 6 52 12 PM" src="https://github.com/user-attachments/assets/b6142a46-2fa5-4cef-a22e-9c6f42998868">
+
+
 _Code is found in the `Code`section, titled ``
