@@ -208,4 +208,6 @@ https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c540739650
 <img width="981" alt="Screenshot 2024-09-14 at 6 52 12 PM" src="https://github.com/user-attachments/assets/b6142a46-2fa5-4cef-a22e-9c6f42998868">
 
 
-_Code is found in the `Code`section, titled ``
+_Code is found in the `Code`section, titled `featureengineering_polynomialregression`
+https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c0ad9fe422676fe0e
+
