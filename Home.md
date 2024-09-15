@@ -7,6 +7,7 @@
 ***
 ## Python and Jupyter Notebooks
 [For easier access to my Machine Learning findings](https://github.com/corytishii/prompt_engineering/wiki/AI-Machine-Learning)
+[Code Wiki](https://github.com/corytishii/prompt_engineering/wiki)
 
 ## Created Prompts:
 LM Tokenization [List 1](https://chatgpt.com/share/e935b869-9c9c-42e5-b621-247e423e30ed)
