@@ -215,8 +215,6 @@ https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c
 >`Packages`
 <img width="751" alt="Screenshot 2024-09-17 at 5 12 06 PM" src="https://github.com/user-attachments/assets/34b00c55-3978-4c0b-b432-7b3561ec7ad2">
 
-_Code is found in the `Code`section in three/four documents, titled ``
-
 >`Problem Statement`
 * Suppose you are the CEO of a restaurant franchise and are considering different cities for opening a new outlet.
 
@@ -273,3 +271,5 @@ _Code is found in the `Code`section in three/four documents, titled ``
 >**`compute_cost`**
 <img width="582" alt="Screenshot 2024-09-17 at 5 41 16 PM" src="https://github.com/user-attachments/assets/158baa4e-ccc5-444c-b5ca-c4b3a6900430">
 
+_Code is found in the `Code`section in three documents, titled `[computecost_linearregression](https://github.com/corytishii/prompt_engineering/commit/e6730a704abba2b61c1fa3d61feaa7b897f132ce)`
+`[compute_gradient](https://github.com/corytishii/prompt_engineering/commit/02118e89e4be0a52ca558eb856ebf9f771cb4534)`[batch_gradient_descent](https://github.com/corytishii/prompt_engineering/commit/2cf8060fb04a4dce325ac793d158ff799ce0f2d6)`
