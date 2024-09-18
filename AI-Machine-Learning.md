@@ -211,3 +211,9 @@ https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c540739650
 _Code is found in the `Code`section, titled `featureengineering_polynomialregression`
 https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c0ad9fe422676fe0e
 
+### Linear Regression Lab
+>`Packages`
+<img width="751" alt="Screenshot 2024-09-17 at 5 12 06 PM" src="https://github.com/user-attachments/assets/34b00c55-3978-4c0b-b432-7b3561ec7ad2">
+
+_Code is found in the `Code`section in three/four documents, titled ``
+
