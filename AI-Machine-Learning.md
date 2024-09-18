@@ -271,5 +271,4 @@ https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c
 >**`compute_cost`**
 <img width="582" alt="Screenshot 2024-09-17 at 5 41 16 PM" src="https://github.com/user-attachments/assets/158baa4e-ccc5-444c-b5ca-c4b3a6900430">
 
-_Code is found in the `Code`section in three documents, titled `[computecost_linearregression](https://github.com/corytishii/prompt_engineering/commit/e6730a704abba2b61c1fa3d61feaa7b897f132ce)`
-`[compute_gradient](https://github.com/corytishii/prompt_engineering/commit/02118e89e4be0a52ca558eb856ebf9f771cb4534)`[batch_gradient_descent](https://github.com/corytishii/prompt_engineering/commit/2cf8060fb04a4dce325ac793d158ff799ce0f2d6)`
+_Code is found in the `Code`section in three documents, titled [computecost_linearregression],[compute_gradient],[batch_gradient_descent]
