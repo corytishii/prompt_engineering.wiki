@@ -270,5 +270,39 @@ https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c
 
 >**`compute_cost`**
 <img width="582" alt="Screenshot 2024-09-17 at 5 41 16 PM" src="https://github.com/user-attachments/assets/158baa4e-ccc5-444c-b5ca-c4b3a6900430">
+*After implementing the code, the cost sum initialized.
+<img width="728" alt="Screenshot 2024-09-17 at 5 49 39 PM" src="https://github.com/user-attachments/assets/3956dd85-45c2-4d8d-8d53-81786f4efa4d">
+
+>**`Gradient descent`**
+<img width="620" alt="Screenshot 2024-09-17 at 5 51 43 PM" src="https://github.com/user-attachments/assets/dc1231b6-0cc3-408a-9b86-86c9a5674543">
+
+*It calculates <img width="91" alt="Screenshot 2024-09-17 at 5 52 48 PM" src="https://github.com/user-attachments/assets/0f46c6e0-c45e-495d-8844-4d349ed26fc8">
+
+>**`compute_gradient function`**
+<img width="624" alt="Screenshot 2024-09-17 at 5 53 41 PM" src="https://github.com/user-attachments/assets/c16fcb42-9d85-4be0-96fe-1d3501c31078">
+
+*Ran the function, and plotted them correctly.
+<img width="681" alt="Screenshot 2024-09-17 at 5 55
+<img width="627" alt="Screenshot 2024-09-17 at 5 56 23 PM" src="https://github.com/user-attachments/assets/b1391f67-b128-4263-a1f9-eff6f6deb969">
+ 11 PM" src="https://github.com/user-attachments/assets/141a345b-15a8-4fe3-8e65-0af6f6c3d69d">
+
+>**`Batch Gradient descent`**
+*Ran the algorithm and initiated the cost sum.
+<img width="718" alt="Screenshot 2024-09-17 at 5 57 51 PM" src="https://github.com/user-attachments/assets/0a04c3dc-4ae4-4f69-8634-14a7a43e4bae">
+*Expected output: w, b found by gradient descent 	1.16636235 -3.63029143940436
+
+**Calculating the predictions of the dataset**
+<img width="427" alt="Screenshot 2024-09-17 at 6 01 18 PM" src="https://github.com/user-attachments/assets/e409ca14-5324-4f02-84f8-757bc0392f2d">
+<img width="393" alt="Screenshot 2024-09-17 at 6 01 45 PM" src="https://github.com/user-attachments/assets/a6810227-94d5-4344-bdc2-61113e7b6d50">
+*The final values of 𝑤,𝑏 can also be used to make predictions on profits. Let's predict what the profit would be in areas of 35,000 and 70,000 people. 
+
+*The model takes in population of a city in 10,000s as input. 
+*Therefore, 35,000 people can be translated into an input to the model as np.array([3.5])
+*Similarly, 70,000 people can be translated into an input to the model
+
+<img width="703" alt="Screenshot 2024-09-17 at 6 03 08 PM" src="https://github.com/user-attachments/assets/f8f51a21-a36a-4243-a5dd-62ef8671eec4">
+ as np.array([7.])
 
 _Code is found in the `Code`section in three documents, titled [computecost_linearregression](https://github.com/corytishii/prompt_engineering/commit/e6730a704abba2b61c1fa3d61feaa7b897f132ce), [compute_gradient](https://github.com/corytishii/prompt_engineering/commit/02118e89e4be0a52ca558eb856ebf9f771cb4534), [batch_gradient_descent](https://github.com/corytishii/prompt_engineering/commit/2cf8060fb04a4dce325ac793d158ff799ce0f2d6)
+
+
