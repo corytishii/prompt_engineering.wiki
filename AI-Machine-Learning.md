@@ -217,3 +217,59 @@ https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c
 
 _Code is found in the `Code`section in three/four documents, titled ``
 
+>`Problem Statement`
+* Suppose you are the CEO of a restaurant franchise and are considering different cities for opening a new outlet.
+
+*I would like to expand your business to cities that may give your restaurant higher profits.
+*The chain already has restaurants in various cities and I have data for profits and populations from the cities.
+*You also have data on cities that are candidates for a new restaurant. For these cities, you have the city population.
+*Can I use the data to help me identify which cities may potentially give your business higher profits?
+
+>`Dataset`
+*Loading the dataset for this task
+*The `load_data()` function shown below loads the data into variables `x_train` and `y_train`.
+*`x_train` is the population of a city
+*`y_train` is the profit of a restaurant in that city. A negative value for profit indicates a loss.
+*Both `X_train` and `y_train` are numpy arrays. 
+<img width="485" alt="Screenshot 2024-09-17 at 5 21 44 PM" src="https://github.com/user-attachments/assets/b167e9f1-f975-4add-99e3-1ebc3d19b60b">
+
+>`Viewing the variables`
+*Code below prints the variable x_train and the type of the variable.
+<img width="564" alt="Screenshot 2024-09-17 at 5 22 56 PM" src="https://github.com/user-attachments/assets/5233fc2b-24de-4381-957c-30fd9ea73410">
+<img width="608" alt="Screenshot 2024-09-17 at 5 23 46 PM" src="https://github.com/user-attachments/assets/e59ad52f-89f7-403b-913a-7af51f3fe34b">
+
+>`Printing the shape of x_train` and `y_train`.
+<img width="831" alt="Screenshot 2024-09-17 at 5 25 42 PM" src="https://github.com/user-attachments/assets/3ecdd03d-61e8-4781-933c-f21f6229b53b">
+
+>**`Visualizing the data`**
+*I'm using a scatter plot to visualize the data, since it has only two properties to plot (profit and population).
+*Many other problems that we encounter will have more than two properties (for example, population, average household income, monthly profits, monthly sales). When having more than two properties, we can still use a scatter plot to see the relationship between each pair of properties.
+<img width="601" alt="Screenshot 2024-09-17 at 5 28 04 PM" src="https://github.com/user-attachments/assets/9d875045-0ff7-4b34-a83c-678eb768dab7">
+*With this model, you can then input a new city's population, and have the model estimate your restaurant's potential monthly profits for that city.
+
+>**`Refresher on linear regression`**
+*Fit the linear regression parameters (𝑤,𝑏) to your dataset.
+*The model function for linear regression, which is a function that maps from x (city population) to y (restaurant's monthly profit for that city) is represented as <img width="140" alt="Screenshot 2024-09-17 at 5 31 11 PM" src="https://github.com/user-attachments/assets/ee895701-bab8-45dc-900c-9eae4fd9cf1f">
+*To train a linear regression model, we want to find the best (𝑤,𝑏) parameters that fit the dataset. 
+*To compare how one choice of (𝑤,𝑏) is better or worse than another choice, we can evaluate it with a cost function 𝐽(𝑤,𝑏). 𝐽 is a function of (𝑤,𝑏). That is, the value of the cost 𝐽(𝑤,𝑏) depends on the value of (𝑤,𝑏).
+*The choice of (𝑤,𝑏) that fits the data the best is the one that has the smallest cost 𝐽(𝑤,𝑏).
+
+*To find the values (𝑤,𝑏) that gets the smallest possible cost 𝐽(𝑤,𝑏), we can use a method called **gradient descent**. With each step of gradient descent, the parameters (𝑤,𝑏) come closer to the optimal values that will achieve the lowest cost 𝐽(𝑤,𝑏).
+
+*The trained linear regression model can then take the input feature 𝑥 (city population) and output a prediction 𝑓𝑤,𝑏(𝑥) (predicted monthly profit for a restaurant in that city).
+
+>**`Compute Cost`**
+*This involves repeated steps to adjust the value of your parameter (𝑤,𝑏) to gradually get a smaller and smaller cost 𝐽(𝑤,𝑏).
+*At each step of gradient descent, it will be helpful for you to monitor your progress by computing the cost 𝐽(𝑤,𝑏) as (𝑤,𝑏) gets updated. 
+* We will implement a function to calculate 𝐽(𝑤,𝑏) so that you can check the progress of your gradient descent implementation.
+
+>**Cost Function**
+*The cost function for linear regression 𝐽(𝑤,𝑏) is defined as <img width="254" alt="Screenshot 2024-09-17 at 5 38 19 PM" src="https://github.com/user-attachments/assets/71168584-d6b8-48f0-93db-9c0bb0c48e1b">
+* We can think of 𝑓𝑤,𝑏(𝑥(𝑖)) as the model's prediction of your restaurant's profit, as opposed to 𝑦(𝑖), which is the actual profit that is recorded in the data. 𝑚 is the number of training examples in the dataset
+
+>**Model prediction**
+*For linear regression with one variable, the prediction of the model 𝑓𝑤,𝑏 for an example 𝑥(𝑖) is representented as:<img width="168" alt="Screenshot 2024-09-17 at 5 39 35 PM" src="https://github.com/user-attachments/assets/1b62d5da-7fd9-44a1-9dac-f3e0a0df0494">
+
+>**`compute_cost`**
+<img width="582" alt="Screenshot 2024-09-17 at 5 41 16 PM" src="https://github.com/user-attachments/assets/158baa4e-ccc5-444c-b5ca-c4b3a6900430">
+
