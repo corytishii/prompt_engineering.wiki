@@ -16,7 +16,7 @@
 >`Model Function`
 <img width="372" alt="Screenshot 2024-09-12 at 3 32 09 PM" src="https://github.com/user-attachments/assets/d7addbcc-9a5c-454c-804a-3a31bc4ab9ea">
 
-_Code is found in the `Code`section, titled `ModelRepresentation_LinearRegression`.
+_Code is found in the `Code`section, titled ModelRepresentation_LinearRegression.
 (https://github.com/corytishii/prompt_engineering/commit/794cc06712dcdd03bfabb299207ef5f2d7d77815)_
 
 ***
@@ -40,7 +40,7 @@ _Code is found in the `Code`section, titled `ModelRepresentation_LinearRegressio
 *Finding a model 𝑓𝑤,𝑏(𝑥)=𝑤𝑥+𝑏, with parameters 𝑤,𝑏, which will accurately predict house values given an input 𝑥. The cost is a measure of how accurate the model is on the training data.
 *This shows that if 𝑤 and 𝑏 can be selected such that the predictions 𝑓𝑤,𝑏(𝑥) match the target data 𝑦, the (𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2 term will be zero and the cost minimized. 
 
-_Code is found in the `Code`section, titled `Cost_Function`
+_Code is found in the `Code`section, titled Cost_Function
 (https://github.com/corytishii/prompt_engineering/commit/12dd37aafb9902b1c64fd6a6295eb2a63e0bbc66)._
 
 ***
@@ -88,7 +88,7 @@ _Code is found in the `Code`section, titled `Cost_Function`
 
 *The graph shows 𝑤's progression over the first few steps of gradient descent. 𝑤 oscillates from positive to negative and cost grows rapidly. Gradient Descent is operating on both 𝑤 and 𝑏 simultaneously, so one needs the 3-D plot on the right for the complete picture.
 
-_Code is found in the `Code`section, titled `gradientdescent_linearregression`
+_Code is found in the `Code`section, titled gradientdescent_linearregression
 (https://github.com/corytishii/prompt_engineering/commit/9ba04032d8a7b63250603a19ca2f03918e4e5b37)._
 
 ***
@@ -108,7 +108,7 @@ _Code is found in the `Code`section, titled `gradientdescent_linearregression`
 >a = np.arange(6).reshape(3, 2) (_To arrive at the same 3 row, 2 column array. The -1 argument tells the routine to compute the number of rows given the size of the array and the number of columns._)
 
 
-_Code is found in the `Code`section, titled `NumPy_Vectorization`
+_Code is found in the `Code`section, titled NumPy_Vectorization
 https://github.com/corytishii/prompt_engineering/commit/f3ac881b5c4c442c36d732d195492a492af50e43
 
 ***
@@ -154,7 +154,7 @@ prediction: 286.17, target value: 232
 prediction: 171.47, target value: 178 
 
 
-_Code is found in the `Code`section, titled `multiplevariable_linearregression`
+_Code is found in the `Code`section, titled multiplevariable_linearregression
 https://github.com/corytishii/prompt_engineering/commit/adf1a508a0c04fe0b0356aa0493a5386799da4b3
 
 ***
@@ -194,7 +194,7 @@ _Details_
 *Another way to view feature scaling is in terms of the cost contours. When feature scales do not match, the plot of cost versus parameters in a contour plot is asymmetric. 
 *the scale of the parameters is matched. The left plot is the cost contour plot of w[0], the square feet versus w[1], the number of bedrooms before normalizing the features. The plot is so asymmetric, the curves completing the contours are not visible. In contrast, when the features are normalized, the cost contour is much more symmetric. The result is that updates to parameters during gradient descent can make equal progress for each parameter. 
 
-_Code is found in the `Code`section, titled `featurescaling_learningratemv`
+_Code is found in the `Code`section, titled featurescaling_learningratemv
 https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c54073965085e47f804026ff65
 
 ***
@@ -208,8 +208,10 @@ https://github.com/corytishii/prompt_engineering/commit/45acf47ccf1e29c540739650
 <img width="981" alt="Screenshot 2024-09-14 at 6 52 12 PM" src="https://github.com/user-attachments/assets/b6142a46-2fa5-4cef-a22e-9c6f42998868">
 
 
-_Code is found in the `Code`section, titled `featureengineering_polynomialregression`
+_Code is found in the `Code`section, titled featureengineering_polynomialregression
 https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c0ad9fe422676fe0e
+
+***
 
 ### Linear Regression Lab
 >`Packages`
