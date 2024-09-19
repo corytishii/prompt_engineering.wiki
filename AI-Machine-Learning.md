@@ -305,4 +305,27 @@ https://github.com/corytishii/prompt_engineering/commit/30ee385f99bd3e462a2ec53c
 
 _Code is found in the `Code`section in three documents, titled [computecost_linearregression](https://github.com/corytishii/prompt_engineering/commit/e6730a704abba2b61c1fa3d61feaa7b897f132ce), [compute_gradient](https://github.com/corytishii/prompt_engineering/commit/02118e89e4be0a52ca558eb856ebf9f771cb4534), [batch_gradient_descent](https://github.com/corytishii/prompt_engineering/commit/2cf8060fb04a4dce325ac793d158ff799ce0f2d6)
 
+### Classification (why it's an insufficient method/approach to model categorical data)
 
+>**`Problems with Classification`**
+<img width="363" alt="Screenshot 2024-09-19 at 3 17 59 PM" src="https://github.com/user-attachments/assets/44a8fb9d-907d-4004-a148-4a98798a1cc1">
+*There's a strike contrast between regression and classification.
+*Examples of classification problems are things like: identifying email as Spam or Not Spam or determining if a tumor is malignant or benign. These are examples of binary classification where there are two possible outcomes. Outcomes can be described in pairs of 'positive'/'negative' such as 'yes'/'no, 'true'/'false' or '1'/'0'. 
+*Plots of classification data sets often use symbols to indicate the outcome of an example. In the plots below, 'X' is used to represent the positive values while 'O' represents negative outcomes. 
+
+<img width="791" alt="Screenshot 2024-09-19 at 3 24 33 PM" src="https://github.com/user-attachments/assets/9c40c974-a90b-48cf-a309-110922682f12">
+*Utilizing the code in the listed document, it created these plots below.
+<img width="795" alt="Screenshot 2024-09-19 at 3 18 42 PM" src="https://github.com/user-attachments/assets/d58f8126-132f-4258-a1fa-d02a97165191">
+*Single variable plot: positive results are shown both a red 'X's and as y=1. Negative results are blue 'O's and are located at y=0.
+*In linear regression, y would not have been limited to two values but could have been any value.
+*For the two-variable plot, the y axis is not available. Positive results are shown as red 'X's, while negative results use the blue 'O' symbol.
+*In the case of linear regression with multiple variables, y would not have been limited to two values and a similar plot would have been three-dimensional.
+
+>**`Approach with Linear Regression`**
+<img width="645" alt="Screenshot 2024-09-19 at 3 26 01 PM" src="https://github.com/user-attachments/assets/c5274b6a-ac17-4497-843b-546ff6577dcf">
+*Utilizing the code above, data plotted proved inaccuracies, demonstrated that linear data did not match the data.
+<img width="672" alt="Screenshot 2024-09-19 at 3 28 40 PM" src="https://github.com/user-attachments/assets/c197c748-f091-46ed-919e-30fd05dd90e6">
+
+
+
+_Code is found in the `Code`section, titled `[classification_problemsarrise](https://github.com/corytishii/prompt_engineering/commit/dada1433e303e6ab5c6a638d55f661caf1e99196)`
