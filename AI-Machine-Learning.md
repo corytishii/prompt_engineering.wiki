@@ -3,7 +3,7 @@
 
 ### Model Representation & Linear Regression
 
-`Model Function`
+**`Model Function`**
 <img width="626" alt="Screenshot 2024-09-12 at 3 31 23 PM" src="https://github.com/user-attachments/assets/533ef8ae-3ce1-4763-91ba-a00276912b3a">
 
 >`Notations`
@@ -328,6 +328,54 @@ _Code is found in the `Code`section in three documents, titled [computecost_line
 *Utilizing the code above, data plotted proved inaccuracies, demonstrated that linear data did not match the data.
 <img width="672" alt="Screenshot 2024-09-19 at 3 28 40 PM" src="https://github.com/user-attachments/assets/c197c748-f091-46ed-919e-30fd05dd90e6">
 
-
-
 _Code is found in the `Code`section, titled [classification_problemsarrise](https://github.com/corytishii/prompt_engineering/commit/dada1433e303e6ab5c6a638d55f661caf1e99196)
+
+***
+
+### Logistic Regression
+**`Logistic Regression`**
+
+*For a classification task, we can start by using our linear regression model, 𝑓𝐰,𝑏(𝐱(𝑖))=𝐰⋅𝐱(𝑖)+𝑏, to predict 𝑦 given 𝑥. 
+*We would like the predictions of our classification model to be between 0 and 1 since our output variable 𝑦 is either 0 or 1. 
+*Can be accomplished by using a "sigmoid function" which maps all input values to values between 0 and 1. 
+<img width="272" alt="Screenshot 2024-09-19 at 4 08 43 PM" src="https://github.com/user-attachments/assets/b841e0ee-f76f-44fd-8422-c47da73d1846">
+
+**`Formula for Sigmoid function`**
+<img width="100" alt="Screenshot 2024-09-19 at 4 09 47 PM" src="https://github.com/user-attachments/assets/b7a031df-65b8-41f6-805e-038e47d18cc0">
+*In logistic regression, z (the input to the sigmoid function), is the output of a linear regression model. 
+*For a single example, 𝑧 is scalar.
+*For multiple examples, 𝑧 may be a vector consisting of 𝑚 values, one for each example. 
+*The implementation of the sigmoid function should cover both of these potential input formats.
+
+*NumPy has a function called [exp()](https://numpy.org/doc/stable/reference/generated/numpy.exp.html), which offers a convenient way to calculate the exponential ( 𝑒𝑧) of all elements in the input array (z).
+*In addition to working with a single number as an input, as shown below.
+<img width="303" alt="Screenshot 2024-09-19 at 4 13 52 PM" src="https://github.com/user-attachments/assets/9865db54-e903-40cb-8748-2d55580e9692">
+
+>**`The sigmoid function is implemented`**
+<img width="493" alt="Screenshot 2024-09-19 at 4 15 00 PM" src="https://github.com/user-attachments/assets/0eb019e9-1b4e-4189-8721-e0df4fd893f5">
+
+>**`What the output of this function is for various value of `z`.`**
+<img width="535" alt="Screenshot 2024-09-19 at 4 15 56 PM" src="https://github.com/user-attachments/assets/2fedb642-df88-4762-b0c0-bcca341392f3">
+
+*Values in the left column are z, and the values in the right column are sigmoid(z). As you can see, the input values to the sigmoid range from -10 to 10, and the output values range from 0 to 1. 
+
+>**`Plot this function using the `matplotlib` library.`**
+<img width="558" alt="Screenshot 2024-09-19 at 4 18 13 PM" src="https://github.com/user-attachments/assets/b499e557-8c6e-46a5-860a-771df82a844a">
+
+*The sigmoid function approaches 0 as z goes to large negative values and approaches 1 as z goes to large positive values.
+
+>**`Logistic Regression.`**
+<img width="957" alt="Screenshot 2024-09-19 at 4 19 38 PM" src="https://github.com/user-attachments/assets/2cb833db-181a-4687-ad81-03d5b884683a">
+*A logistic regression model applies the sigmoid to the familiar linear regression model.
+
+>**`Applying logistic regression to the categorical data example of tumor classification.`**
+<img width="348" alt="Screenshot 
+<img width="823" alt="Screenshot 2024-09-19 at 4 21 57 PM" src="https://github.com/user-attachments/assets/c6adcd07-52b9-472f-8151-ad1590795c42">
+2024-09-19 at 4 21 15 PM" src="https://github.com/user-attachments/assets/624216f1-1dcd-429f-a500-a559b1e5e3e3">
+
+_Code is found in the `Code`section, titled [logicstic_regression](https://github.com/corytishii/prompt_engineering/commit/2e253db419d7e7939e8c27cc14985fdc5d793fc4)
+
+***
+
+### 
+**``**
