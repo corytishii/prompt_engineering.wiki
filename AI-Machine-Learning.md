@@ -433,6 +433,11 @@ if 𝐰⋅𝐱+𝑏<0, the model predicts 𝑦=0
 *The shaded region represents −3+𝑥0+𝑥1<0. The region above the line is −3+𝑥0+𝑥1>0.
 *Any point in the shaded region (under the line) is classified as 𝑦=0. Any point on or above the line is classified as 𝑦=1. This line is known as the "decision boundary".
 
-
-
 _Code is found in the `Code`section, titled [logisticregression, decisionboundary](https://github.com/corytishii/prompt_engineering/commit/4eb6ea11b5015cbd2598fbd6e02f840071871a01)
+
+***
+
+### Logistic Regression, Decision Boundary 
+**`Dataset`**
+
+_Code is found in the `Code`section, titled 
