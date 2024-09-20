@@ -490,11 +490,11 @@ and when 𝑦(𝑖)=1, the right-hand term is eliminated:
 
 *With the new logistic loss function, a cost function can be produced that incorporates the loss from all the examples. 
 
-_Code is found in the `Code`section, titled [logisticregression_logisticloss](https://github.com/corytishii/prompt_engineering/commit/fa8587e7adf863fb56ef0480ebbd0dc0a1056c66)
-
 **`the cost vs parameters curve `**
 <img width="918" alt="Screenshot 2024-09-19 at 6 06 02 PM" src="https://github.com/user-attachments/assets/bf198189-b336-49ab-bd05-084ebf93c995">
 *well suited to gradient descent! It does not have plateaus, local minima, or discontinuities. Note, it is not a bowl as in the case of squared error. Both the cost and the log of the cost are plotted to illuminate the fact that the curve, when the cost is small, has a slope and continues to decline. 
+
+_Code is found in the `Code`section, titled [logisticregression_logisticloss](https://github.com/corytishii/prompt_engineering/commit/fa8587e7adf863fb56ef0480ebbd0dc0a1056c66)
 
 ***
 
