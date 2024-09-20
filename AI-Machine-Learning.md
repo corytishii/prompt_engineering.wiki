@@ -498,7 +498,56 @@ _Code is found in the `Code`section, titled [logisticregression_logisticloss](ht
 
 ***
 
-### 
+### Cost Function for Logistic Regression
+**`Dataset`**
+*The ataset used in the decision boundary.
+<img width="461" alt="Screenshot 2024-09-19 at 6 38 03 PM" src="https://github.com/user-attachments/assets/7e87fe83-dfa3-4a69-a496-5bf2692686ac">
+`X_train = np.array([[0.5, 1.5], [1,1], [1.5, 0.5], [3, 0.5], [2, 2], [1, 2.5]])  #(m,n)
+y_train = np.array([0, 0, 0, 1, 1, 1])        
+*The data points with label 𝑦=1 are shown as red crosses, while the data points with label 𝑦=0 are shown as blue circles.                                   #(m,)`
+<img width="417" alt="Screenshot 2024-09-19 at 6 41 11 PM" src="https://github.com/user-attachments/assets/3b50e297-5bb4-4da7-ace0-707e51852fb5">
+
+**`Cost function`**
+*While developing a logistic loss function, loss is defined to apply to one example. We combine the losses to form the cost, which includes all the examples.
+*the cost function is of the form
+𝐽(𝐰,𝑏)=1𝑚∑𝑖=0𝑚−1[𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))]
+where
+*𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖)) is the cost for a single data point, which is:
+𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))=−𝑦(𝑖)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−𝑦(𝑖))log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+*where m is the number of training examples in the data set and: 
+<img width="163" alt="Screenshot 2024-09-19 at 6 44 10 PM" src="https://github.com/user-attachments/assets/69aa7b89-1819-42d9-9190-1f94e61da40b">
+
+**`Code Description`**
+*The algorithm for compute_cost_logistic loops over all the examples calculating the loss for each example and accumulating the total.
+*Note: The variables X and y are not scalar values but matrices of shape (𝑚,𝑛) and (𝑚,) respectively, where 𝑛 is the number of features and 𝑚 is the number of training examples.
+<img width="563" alt="Screenshot 2024-09-19 at 6 45 53 PM" src="https://github.com/user-attachments/assets/2b5d9f7d-81be-4729-994c-ea8497add18f">
+
+*Check the implementation of the cost function using the cell below.
+<img width="517" alt="Screenshot 2024-09-19 at 6 46 59 PM" src="https://github.com/user-attachments/assets/a1020b86-779a-4f6c-8d30-471c407a974e">
+*The expected outputs matched.
+
+**`Example`**
+*What the cost function output is for a different value of 𝑤. 
+*We plotted the decision boundary for 𝑏=−3,𝑤0=1,𝑤1=1. That is, we had b = -3, w = np.array([1,1]).
+
+*Let's say we want to see if 𝑏=−4,𝑤0=1,𝑤1=1, or b = -4, w = np.array([1,1]) provides a better model.
+
+*Plotting the decision boundary for these two different 𝑏 values to see which one fits the data better.
+*For 𝑏=−3,𝑤0=1,𝑤1=1, we'll plot −3+𝑥0+𝑥1=0 (shown in blue)
+*For 𝑏=−4,𝑤0=1,𝑤1=1, we'll plot −4+𝑥0+𝑥1=0 (shown in magenta)
+<img width="483" alt="Screenshot 2024-09-19 at 6 49 50 PM" src="https://github.com/user-attachments/assets/c92bb807-9238-4b79-acd1-83100c87895b">
+<img width="414" alt="Screenshot 2024-09-19 at 6 50 54 PM" src="https://github.com/user-attachments/assets/0acf0c30-6c2d-4cd6-87e3-ecb6ffefc4fa">
+*`b = -4, w = np.array([1,1])` is a worse model for the training data. Let's find out if the cost function implementation reflects this finding.
+
+<img width="710" alt="Screenshot 2024-09-19 at 6 52 42 PM" src="https://github.com/user-attachments/assets/fe9f40e8-8a19-4c6d-b36b-147d6676e550">
+*The cost function behaves as expected and the cost for `b = -4, w = np.array([1,1])` is indeed higher than the cost for `b = -3, w = np.array([1,1])`
+
+
+_Code is found in the `Code`section, titled [costfunction_logisticregression](https://github.com/corytishii/prompt_engineering/commit/a363a6ac6784a83a1d11ec1a6b8b978f4eb0292f)
+
+***
+
+###
 **``**
 
 _Code is found in the `Code`section, titled
