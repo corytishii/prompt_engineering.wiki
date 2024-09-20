@@ -432,6 +432,7 @@ if 𝐰⋅𝐱+𝑏<0, the model predicts 𝑦=0
 *The blue line represents the line 𝑥0+𝑥1−3=0 and it should intersect the x1 axis at 3 (if we set 𝑥1 = 3, 𝑥0 = 0) and the x0 axis at 3 (if we set 𝑥1 = 0, 𝑥0 = 3). 
 *The shaded region represents −3+𝑥0+𝑥1<0. The region above the line is −3+𝑥0+𝑥1>0.
 *Any point in the shaded region (under the line) is classified as 𝑦=0. Any point on or above the line is classified as 𝑦=1. This line is known as the "decision boundary".
+*With using higher order polynomial terms (eg: 𝑓(𝑥)=𝑔(𝑥20+𝑥1−1), we can come up with more complex non-linear boundaries.
 
 _Code is found in the `Code`section, titled [logisticregression, decisionboundary](https://github.com/corytishii/prompt_engineering/commit/4eb6ea11b5015cbd2598fbd6e02f840071871a01)
 
