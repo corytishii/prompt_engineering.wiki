@@ -377,5 +377,62 @@ _Code is found in the `Code`section, titled [logicstic_regression](https://githu
 
 ***
 
-### 
-**``**
+### Logistic Regression, Decision Boundary 
+**`Dataset`**
+*The input variable `X` is a numpy array which has 6 training examples, each with two features
+*The output variable `y` is also a numpy array with 6 examples, and y is either 0 or 1
+
+<img width="631" alt="Screenshot 2024-09-19 at 4 47 22 PM" src="https://github.com/user-attachments/assets/e10cae4e-46a6-4359-ba69-f2cf5f384327">
+`X = np.array([[0.5, 1.5], [1,1], [1.5, 0.5], [3, 0.5], [2, 2], [1, 2.5]])
+y = np.array([0, 0, 0, 1, 1, 1]).reshape(-1,1) `
+
+**`Plotting data`**
+*The data points with label 𝑦=1 are shown as red crosses, while the data points with label 𝑦=0 are shown as blue circles. 
+<img width="425" alt="Screenshot 2024-09-19 at 4 46 51 PM" src="https://github.com/user-attachments/assets/e5edeb9e-1c3e-45e9-ac53-549c8b9d9e06">
+
+**`Logistic regression model`**
+*Training a logistic regression model on this data is formed 
+𝑓(𝑥)=𝑔(𝑤0𝑥0+𝑤1𝑥1+𝑏)
+where 𝑔(𝑧)=11+𝑒−𝑧, which is the sigmoid function
+
+*If we trained the model and get the parameters as 𝑏=−3,𝑤0=1,𝑤1=1. That is,
+𝑓(𝑥)=𝑔(𝑥0+𝑥1−3)
+
+*To understand what this trained model is predicting by plotting its decision boundary.
+
+**`Refresher on logistic regression and decision boundary`**
+*For logistic regression, the model is represented as
+𝑓𝐰,𝑏(𝐱(𝑖))=𝑔(𝐰⋅𝐱(𝑖)+𝑏)
+where 𝑔(𝑧) is known as the sigmoid function and it maps all input values to values between 0 and 1:
+
+𝑔(𝑧)=11+𝑒−𝑧
+and 𝐰⋅𝐱 is the vector dot product:
+𝐰⋅𝐱=𝑤0𝑥0+𝑤1𝑥1
+
+*Interpreted the output of the model (𝑓𝐰,𝑏(𝑥)) as the probability that 𝑦=1 given 𝐱 and parameterized by 𝐰 and 𝑏.
+*To get a final prediction (𝑦=0 or 𝑦=1) from the logistic regression model, we can use the following heuristic -
+if 𝑓𝐰,𝑏(𝑥)>=0.5, predict 𝑦=1
+
+if 𝑓𝐰,𝑏(𝑥)<0.5, predict 𝑦=0
+
+**`plot the sigmoid function to see where 𝑔(𝑧)>=0.5`**
+<img width="558" alt="Screenshot 2024-09-19 at 4 55 13 PM" src="https://github.com/user-attachments/assets/e94dd23e-e183-460c-bf85-d557e74aa731">
+*𝑔(𝑧)>=0.5 for 𝑧>=0
+*For a logistic regression model, 𝑧=𝐰⋅𝐱+𝑏. Therefore,
+if 𝐰⋅𝐱+𝑏>=0, the model predicts 𝑦=1
+if 𝐰⋅𝐱+𝑏<0, the model predicts 𝑦=0
+
+**`Plotting decision boundary`**
+*The logistic regression model has the form
+𝑓(𝐱)=𝑔(−3+𝑥0+𝑥1)
+*This model predicts 𝑦=1 if −3+𝑥0+𝑥1>=0
+*Plotting −3+𝑥0+𝑥1=0, which is equivalent to 𝑥1=3−𝑥0.
+<img width="475" alt="Screenshot 2024-09-19 at 5 09 59 PM" src="https://github.com/user-attachments/assets/ae5500b9-77c2-448e-bfc8-7166bade70d9">
+<img width="473" alt="Screenshot 2024-09-19 at 5 10 24 PM" src="https://github.com/user-attachments/assets/f0602e5c-9f65-46db-afc0-1d1ffe8b7b7b">
+*The blue line represents the line 𝑥0+𝑥1−3=0 and it should intersect the x1 axis at 3 (if we set 𝑥1 = 3, 𝑥0 = 0) and the x0 axis at 3 (if we set 𝑥1 = 0, 𝑥0 = 3). 
+*The shaded region represents −3+𝑥0+𝑥1<0. The region above the line is −3+𝑥0+𝑥1>0.
+*Any point in the shaded region (under the line) is classified as 𝑦=0. Any point on or above the line is classified as 𝑦=1. This line is known as the "decision boundary".
+
+
+
+_Code is found in the `Code`section, titled [logisticregression, decisionboundary](https://github.com/corytishii/prompt_engineering/commit/4eb6ea11b5015cbd2598fbd6e02f840071871a01)
