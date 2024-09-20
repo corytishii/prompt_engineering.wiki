@@ -438,7 +438,67 @@ _Code is found in the `Code`section, titled [logisticregression, decisionboundar
 
 ***
 
-### Logistic Regression, Decision Boundary 
-**`Dataset`**
+### Logistic Regression, Logistic Loss 
+**`Squared error for logistic regression?`**
+*For Linear Regression, we used the squared error cost function: The equation for the squared error cost with one variable is: 
+𝐽(𝑤,𝑏)=12𝑚∑𝑖=0𝑚−1(𝑓𝑤,𝑏(𝑥(𝑖))−𝑦(𝑖))2
+where
+𝑓𝑤,𝑏(𝑥(𝑖))=𝑤𝑥(𝑖)+𝑏
+<img width="382" alt="Screenshot 2024-09-19 at 5 51 38 PM" src="https://github.com/user-attachments/assets/474da2fc-60eb-4a9f-9541-f0d787cff01b">
 
-_Code is found in the `Code`section, titled 
+*The squared error cost had the nice property that following the derivative of the cost leads to the minimum.
+<img width="422" alt="Screenshot 2024-09-19 at 5 52 30 PM" src="https://github.com/user-attachments/assets/b22f09a3-c73b-4a93-a7b0-56bfea9ca9e8">
+*The cost function worked well for linear regression, it is natural to consider it for logistic regression as well. 
+*𝑓𝑤𝑏(𝑥) now has a non-linear component, the sigmoid function: 𝑓𝑤,𝑏(𝑥(𝑖))=𝑠𝑖𝑔𝑚𝑜𝑖𝑑(𝑤𝑥(𝑖)+𝑏).
+
+
+**`squared error cost on the example from an earlier lab, now including the sigmoid`.**
+*Training data:
+<img width="624" alt="Screenshot 2024-09-19 at 5 54 46 PM" src="https://github.com/user-attachments/assets/4245f86a-dd6e-4497-b280-fad0c6904609">
+<img width="660" alt="Screenshot 2024-09-19 at 5 55 33 PM" src="https://github.com/user-attachments/assets/1548c9c7-7f84-40d4-ad33-d7ea442c5497">
+*The surface is not as smooth as the `soup bowl` from linear regression.
+*Logistic regression requires a cost function more suitable to its non-linear nature. This starts with a Loss function. 
+
+**`Logistic Loss Function`**
+<img width="746" alt="Screenshot 2024-09-19 at 5 57 27 PM" src="https://github.com/user-attachments/assets/2c4597e6-7f5f-4226-9e33-fbd846d853d3">
+*It uses a loss function more suited to the task of categorization where the target is 0 or 1 rather than any number. 
+**Loss** is a measure of the difference of a single example to its target value while the
+**Cost** is a measure of the losses over the training set
+
+*Defined as 
+𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))is the cost for a single data point, which is:
+<img width="412" alt="Screenshot 2024-09-19 at 6 00 00 PM" src="https://github.com/user-attachments/assets/5c39f835-b996-497a-9ccc-085db80504c2">
+*𝑓𝐰,𝑏(𝐱(𝑖)) is the model's prediction, while 𝑦(𝑖) is the target value.
+*𝑓𝐰,𝑏(𝐱(𝑖))=𝑔(𝐰⋅𝐱(𝑖)+𝑏) where function 𝑔 is the sigmoid function.
+
+*The defining feature of this loss function is the fact that it uses two separate curves. One for the case when the target is zero or (𝑦=0) and another for when the target is one (𝑦=1). Combined, these curves provide the behavior useful for a loss function, namely, being zero when the prediction matches the target and rapidly increasing in value as the prediction differs from the target.
+
+<img width="624" alt="Screenshot 2024-09-19 at 6 01 57 PM" src="https://github.com/user-attachments/assets/9caa01e4-155c-4f2f-b9fe-06bb5c20bf6c">
+*Combined, the curves are similar to the quadratic curve of the squared error loss. Note, the x-axis is 𝑓𝐰,𝑏 which is the output of a sigmoid. The sigmoid output is strictly between 0 and 1.
+
+*The loss function above can be rewritten to be easier to implement. 
+𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))=(−𝑦(𝑖)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−𝑦(𝑖))log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+*𝑦(𝑖) can have only two values, 0 and 1. One can then consider the equation in two pieces:
+when 𝑦(𝑖)=0, the left-hand term is eliminated:
+
+𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),0)=(−(0)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−0)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+=−log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+
+and when 𝑦(𝑖)=1, the right-hand term is eliminated:
+𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),1)=(−(1)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−1)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+=−log(𝑓𝐰,𝑏(𝐱(𝑖)))
+
+*With the new logistic loss function, a cost function can be produced that incorporates the loss from all the examples. 
+
+_Code is found in the `Code`section, titled [logisticregression_logisticloss](https://github.com/corytishii/prompt_engineering/commit/fa8587e7adf863fb56ef0480ebbd0dc0a1056c66)
+
+**`the cost vs parameters curve `**
+<img width="918" alt="Screenshot 2024-09-19 at 6 06 02 PM" src="https://github.com/user-attachments/assets/bf198189-b336-49ab-bd05-084ebf93c995">
+*well suited to gradient descent! It does not have plateaus, local minima, or discontinuities. Note, it is not a bowl as in the case of squared error. Both the cost and the log of the cost are plotted to illuminate the fact that the curve, when the cost is small, has a slope and continues to decline. 
+
+***
+
+### 
+**``**
+
+_Code is found in the `Code`section, titled
