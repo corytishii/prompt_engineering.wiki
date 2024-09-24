@@ -626,6 +626,30 @@ _Code is found in the `Code`section, titled [logisticregression_scikit-learn](ht
 
 ***
 
+###Overfitting
+**`Goals`**
+`%matplotlib widget
+import matplotlib.pyplot as plt
+from ipywidgets import Output
+from plt_overfit import overfit_example, output
+plt.style.use('./deeplearning.mplstyle')`
+
+**`Overfitting`**
+`plt.close("all")
+display(output)
+ofit = overfit_example(False)`
+<img width="773" alt="Screenshot 2024-09-23 at 5 59 57 PM" src="https://github.com/user-attachments/assets/e14a0487-c8c4-496d-b553-5304a819e94e">
+<img width="759" alt="Screenshot 2024-09-23 at 6 00 17 PM" src="https://github.com/user-attachments/assets/5701f520-000c-47c4-bcd5-09f995692ea7">
+<img width="716" alt="Screenshot 2024-09-23 at 6 00 41 PM" src="https://github.com/user-attachments/assets/63309148-bf94-4faa-8fcd-7647140177aa">
+
+*The 'ideal' curves represent the generator model to which noise was added to achieve the data set.
+*'fit' does not use pure gradient descent to improve speed. These methods can be used on smaller data sets. 
+
+
+_Code is found in the `Code`section, titled [overfitting](https://github.com/corytishii/prompt_engineering/commit/fb914787447e7430df490b62dcced579159d1714)
+
+***
+
 ###
 **``**
 
