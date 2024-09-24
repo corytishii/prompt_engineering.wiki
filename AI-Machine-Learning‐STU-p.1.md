@@ -603,6 +603,29 @@ _Code is found in the `Code`section, titled [gradientdescent_logisticregression]
 
 ***
 
+### Logistic Regression using Scikit-Learn
+**`Dataset`**
+`import numpy as np
+
+X = np.array([[0.5, 1.5], [1,1], [1.5, 0.5], [3, 0.5], [2, 2], [1, 2.5]])
+y = np.array([0, 0, 0, 1, 1, 1])`
+
+**`Fit the Model`**
+*The code below imports the [logistic regression model](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression) from scikit-learn. We can fit this model on the training data by calling `fit` function.
+<img width="653" alt="Screenshot 2024-09-23 at 5 11 29 PM" src="https://github.com/user-attachments/assets/7f2ad5f6-98ab-466b-ad70-b3888aa68512">
+
+**`Make Predictions`**
+*The predictions made by this model by calling the `predict` function.
+<img width="383" alt="Screenshot 2024-09-23 at 5 25 32 PM" src="https://github.com/user-attachments/assets/e9fc5814-bd22-4566-bc69-ec3772a54041">
+
+**`Calculate accuracy`**
+*We can calculate this accuracy of this model by calling the `score` function.
+<img width="483" alt="Screenshot 2024-09-23 at 5 26 39 PM" src="https://github.com/user-attachments/assets/d3bd9813-f465-4e34-a68e-47073db233ec">
+
+_Code is found in the `Code`section, titled [logisticregression_scikit-learn](https://github.com/corytishii/prompt_engineering/commit/4d2c9972733c89424aab9c2cb7bd814cd2b4c70e)
+
+***
+
 ###
 **``**
 
