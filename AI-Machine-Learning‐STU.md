@@ -547,6 +547,62 @@ _Code is found in the `Code`section, titled [costfunction_logisticregression](ht
 
 ***
 
+### Gradient Descent -- Logistic Regression
+**`Dataset`**
+<img width="678" alt="Screenshot 2024-09-23 at
+<img width="353" alt="Screenshot 2024-09-23 at 4 37 26 PM" src="https://github.com/user-attachments/assets/e6a13f33-55e0-45c0-9a7f-01b76f8633df">
+ 4 37 15 PM" src="https://
+<img width="407" alt="Screenshot 2024-09-23 at 4 40 16 PM" src="https://github.com/user-attachments/assets/1a4e3af6-1d31-4bc4-b9fa-44ce4ea11b3f">
+github.com/user-attachments/assets/a96591bd-0042-46d0-9cb7-ab0041a5d9f9">
+
+**`Logistic Gradient Descent`**
+*gradient descent algorithm utilizes the gradient calculation:
+<img width="317" alt="Screenshot 2024-09-23 at 4 43 02 PM" src="https://github.com/user-attachments/assets/8b877eb6-b740-4758-a2c2-4df3367af2cd">
+*gradient descent for logistic regression:
+<img width="382" alt="Screenshot 2024-09-23 at 4 42 17 PM" src="https://github.com/user-attachments/assets/900f91ce-a95c-4117-b5f8-257484fd0c88">
+*Where each iteration performs simultaneous updates on 𝑤𝑗 for all 𝑗, where 
+<img width="267" alt="Screenshot 2024-09-23 at 4 42 04 PM" src="https://github.com/user-attachments/assets/9bc5d14c-e7e1-4ed4-9271-e8fd19349184">
+*m is the number of training examples in the data set 
+*𝑓𝐰,𝑏(𝑥(𝑖)) is the model's prediction, while 𝑦(𝑖) is the target
+*For a logistic regression model
+𝑧=𝐰⋅𝐱+𝑏
+𝑓𝐰,𝑏(𝑥)=𝑔(𝑧)
+where 𝑔(𝑧) is the sigmoid function:
+<img width="94" alt="Screenshot 2024-09-23 at 4 47 14 PM" src="https://github.com/user-attachments/assets/40f33920-1c15-4615-9c5f-dfd26b957a4f">
+
+**`Gradient Descent Implementation`**
+*gradient descent algorithm implementation has two components: 
+*The loop implementing equation
+
+**`Calculating the Gradient, Code Description`**
+*Implements equation (2),(3) above for all 𝑤𝑗 and 𝑏. There are many ways to implement this:
+<img width="609" alt="Screenshot 2024-09-23 at 4 51 31 PM" src="https://github.com/user-attachments/assets/13b684ad-06c5-4953-96a7-3ef7671eea5b">
+
+*Checked the implementation of the gradient function, came up with errors
+<img width="720" alt="Screenshot 2024-09-23 at 4 52 41 PM" src="https://github.com/user-attachments/assets/2672f6df-929b-47e4-866f-4d052e67e262">
+
+**`Gradient Descent Code`**
+*Ran the run gradient descent, also came up with errors.
+<img width="750" alt="Screenshot 2024-09-23 at 4 54 40 PM" src="https://github.com/user-attachments/assets/ee7767b5-00c5-46b2-8965-895f55b9b458">
+
+**`Data set`**
+*With two parameters, 𝑤, 𝑏, it is possible to plot the cost function using a contour plot to get a better idea of what gradient descent is up to.
+<img width="354" alt="Screenshot 2024-09-23 at 4 56 34 PM" src="https://github.com/user-attachments/assets/ddc41bd0-0e71-4b9b-aa0c-b7fce3915d1c">
+*The data points with label 𝑦=1 are shown as red crosses, while the data points with label 𝑦=0 are shown as blue circles.
+<img width="424" alt="Screenshot 2024-09-23 at 4 58 12 PM" src="https://github.com/user-attachments/assets/14fd4005-3789-44f6-97d8-a9954b02101e">
+
+`w_range = np.array([-1, 7])
+b_range = np.array([1, -14])
+quad = plt_quad_logistic( x_train, y_train, w_range, b_range )`
+<img width="838" alt="Screenshot 2024-09-23 at 4 59 38 PM" src="https://github.com/user-attachments/assets/be25fc03-8b98-4ddf-86b0-9c2811e0dc4e">
+
+
+
+_Code is found in the `Code`section, titled [gradientdescent_logisticregression](https://github.com/corytishii/prompt_engineering/commit/cc162fa1cbf94e817c154453580eb14f9ae6ba1d)
+
+
+***
+
 ###
 **``**
 
