@@ -650,6 +650,80 @@ _Code is found in the `Code`section, titled [overfitting](https://github.com/cor
 
 ***
 
+### Regularized Cost and Gradient
+**`import numpy as np
+%matplotlib widget
+import matplotlib.pyplot as plt
+from plt_overfit import overfit_example, output
+from lab_utils_common import sigmoid
+np.set_printoptions(precision=8)`**
+
+**`Adding regularization`**
+<img width="870" alt="Screenshot 2024-09-25 at 4 03 16 PM" src="https://github.com/user-attachments/assets/6aa7106c-53d5-4f06-b930-654d6a5b1286">
+*`Cost`
+*Functions differ significantly between linear and logistic regression, but adding regularization to the equations is the same.
+*`Gradient`
+*The gradient functions for linear and logistic regression are very similar. They differ only in the implementation of 𝑓𝑤𝑏.
+
+**`Cost functions with regularization`**
+**Cost function for regularized linear regression**
+*The equation for the cost function regularized linear regression:
+<img width="984" alt="Screenshot 2024-09-25 at 4 06 47 PM" src="https://github.com/user-attachments/assets/60cefe20-9b57-40a9-9668-58dba70f57d4">
+*To the cost function without regularization:
+<img width="260" alt="Screenshot 2024-09-25 at 4 07 52 PM" src="https://github.com/user-attachments/assets/462b1dad-ac76-4dae-8a9e-c25dc0a09a42">
+*The key difference is the regularization term: 
+<img width="89" alt="Screenshot 2024-09-25 at 4 08 20 PM" src="https://github.com/user-attachments/assets/83e8a8fa-fb63-4ab4-bb1a-5da55ba7366e">
+*Encourages gradient descent to minimize the size of the parameters.
+
+*The standard pattern is being used, a `for loop` over all `m`.
+*After the code was implemented & ran:
+<img width="637" alt="Screenshot 2024-09-25 at 4 10 55 PM" src="https://github.com/user-attachments/assets/71c9764b-fd9e-4fff-a8f0-75d50f76a941">
+
+**`Cost function for regularized logistic regression`**
+*In regularized logistic regression, the cost function is of the form : <img width="983" alt="Screenshot 2024-09-25 at 4 12 13 PM" src="https://github.com/user-attachments/assets/13a82a95-c598-41d9-9186-a0fc7a39b6ea">
+*& Then to the cost function without regularization:<img width="515" alt="Screenshot 2024-09-25 at 4 13 10 PM" src="https://github.com/user-attachments/assets/1d1cdf37-5154-4b4a-8405-32180f4be1cb">
+*The case in linear regression above, the difference is the regularization term: 
+<img width="91" alt="Screenshot 2024-09-25 at 4 13 43 PM" src="https://github.com/user-attachments/assets/0fc86d5f-a9c9-46a9-8a75-f72636885b6f">
+*This term encourages gradient descent to minimize the size of the parameters. The parameter 𝑏 is not regularized.
+
+*`Ran the cell`
+<img width="653" alt="Screenshot 2024-09-25 at 4 15 44 PM" src="https://github.com/user-attachments/assets/c42d4e68-15fd-4733-af57-0f4d189e8e9d">
+
+*`Gradient descent with regularization`*
+*Algorithm for running gradient descent does not change with regularization:
+<img width="319" alt="Screenshot 2024-09-25 at 4 32 07 PM" src="https://github.com/user-attachments/assets/22f25ce3-f152-40e8-9441-342d722a8da7">
+*Where each iteration performs simultaneous updates on 𝑤𝑗 for all 𝑗.
+*Its main change with regularization is computing the gradients.
+
+*`Computing the Gradient with regularization (both linear/logistic)`*
+*Gradient calculation for both linear and logistic regression are nearly identical, differing only in computation of 𝑓𝐰𝑏.
+<img width="642" alt="Screenshot 2024-09-25 at 4 34 46 PM" src="https://github.com/user-attachments/assets/e5935433-8735-494b-98a5-bedde2920715">
+
+*The term which adds regularization is: <img width="45" alt="Screenshot 2024-09-25 at 4 35 57 PM" src="https://github.com/user-attachments/assets/559ed49a-f0c5-415b-b878-e8f099c3bf88">
+
+**`Gradient function for regularized linear regression`**
+*`Ran the cell`
+<img width="781" alt="Screenshot 2024-09-25 at 4 37 06 PM" src="https://github.com/user-attachments/assets/68c61a8c-d65c-456e-bba7-663e7a7b3f22">
+
+**`Gradient function for regularized logistic regression`**
+<img width="715" alt="Screenshot 2024-09-25 at 4 38 32 PM" src="https://github.com/user-attachments/assets/b134a51f-37ca-4b6b-bf63-354d1f82c440">
+*`Ran the cell`
+<img width="794" alt="Screenshot 2024-09-25 at 4 39 09 PM" src="https://github.com/user-attachments/assets/72dab710-9d67-40a1-9d8c-aff0e93077ce">
+
+**`Rerun over-fitting`**
+`plt.close("all")
+display(output)
+ofit = overfit_example(True)`
+
+<img width="780" alt="Screenshot 2024-09-25 at 4 40 04 PM" src="https://github.com/user-attachments/assets/432d416d-3cab-4d6c-b0d0-810b15df8aef">
+<img width="712" alt="Screenshot 2024-09-25 at 4 40 31 PM" src="https://github.com/user-attachments/assets/b4a29a81-c83e-43bc-8b57-64242d6faf2d">
+<img width="696" alt="Screenshot 2024-09-25 at 4 40 48 PM" src="https://github.com/user-attachments/assets/8080568e-f257-4430-940f-447ed05c26a2">
+<img width="698" alt="Screenshot 2024-09-25 at 4 41 03 PM" src="https://github.com/user-attachments/assets/53399169-8380-46c4-903f-f84a2860d9cb">
+
+_Code is found in the `Code`section, titled [regularizedcost_gradient](https://github.com/corytishii/prompt_engineering/commit/2e0b9d800b7adeb0a85c967f29f9c93952ab9192)
+
+***
+
 ###
 **``**
 
